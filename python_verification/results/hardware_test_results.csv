@@ -1,0 +1,554 @@
+﻿global_index,case_id,category,case_name,phase,window_N,threshold_raw,sample_raw,sample_value,expected_decision,expected_z_raw,expected_status,fpga_z_raw,fpga_status,fpga_sample_raw,comparison,failed_fields,row_type
+1,01,Basic,Warm-up si primul scor valid,faza_1,4,196608,655360,10.00000000,WARMUP,0,0x20,0,0x20,655360,PASS,,TEST
+2,01,Basic,Warm-up si primul scor valid,faza_1,4,196608,1310720,20.00000000,WARMUP,0,0x20,0,0x20,1310720,PASS,,TEST
+3,01,Basic,Warm-up si primul scor valid,faza_1,4,196608,1966080,30.00000000,WARMUP,0,0x20,0,0x20,1966080,PASS,,TEST
+4,01,Basic,Warm-up si primul scor valid,faza_1,4,196608,2621440,40.00000000,WARMUP,0,0x20,0,0x20,2621440,PASS,,TEST
+5,01,Basic,Warm-up si primul scor valid,faza_1,4,196608,1966080,30.00000000,NORMAL,29308,0x02,29308,0x02,1966080,PASS,,TEST
+6,02-SETUP,SETUP,Reset logic prin schimbarea temporara a ferestrei,N=2,2,196608,0,0.00000000,WARMUP,0,0x20,0,0x20,0,PASS,,SETUP
+7,02,Basic,Esantion normal,faza_1,4,196608,655360,10.00000000,WARMUP,0,0x20,0,0x20,655360,PASS,,TEST
+8,02,Basic,Esantion normal,faza_1,4,196608,1310720,20.00000000,WARMUP,0,0x20,0,0x20,1310720,PASS,,TEST
+9,02,Basic,Esantion normal,faza_1,4,196608,1966080,30.00000000,WARMUP,0,0x20,0,0x20,1966080,PASS,,TEST
+10,02,Basic,Esantion normal,faza_1,4,196608,2621440,40.00000000,WARMUP,0,0x20,0,0x20,2621440,PASS,,TEST
+11,02,Basic,Esantion normal,faza_1,4,196608,1638400,25.00000000,NORMAL,0,0x02,0,0x02,1638400,PASS,,TEST
+12,03-SETUP,SETUP,Reset logic prin schimbarea temporara a ferestrei,N=2,2,196608,0,0.00000000,WARMUP,0,0x20,0,0x20,0,PASS,,SETUP
+13,03,Basic,Anomalie pozitiva,faza_1,4,196608,655360,10.00000000,WARMUP,0,0x20,0,0x20,655360,PASS,,TEST
+14,03,Basic,Anomalie pozitiva,faza_1,4,196608,1310720,20.00000000,WARMUP,0,0x20,0,0x20,1310720,PASS,,TEST
+15,03,Basic,Anomalie pozitiva,faza_1,4,196608,1966080,30.00000000,WARMUP,0,0x20,0,0x20,1966080,PASS,,TEST
+16,03,Basic,Anomalie pozitiva,faza_1,4,196608,2621440,40.00000000,WARMUP,0,0x20,0,0x20,2621440,PASS,,TEST
+17,03,Basic,Anomalie pozitiva,faza_1,4,196608,6553600,100.00000000,ANOMALIE,439629,0x03,439629,0x03,6553600,PASS,,TEST
+18,04-SETUP,SETUP,Reset logic prin schimbarea temporara a ferestrei,N=2,2,196608,0,0.00000000,WARMUP,0,0x20,0,0x20,0,PASS,,SETUP
+19,04,Basic,Anomalie negativa,faza_1,4,196608,655360,10.00000000,WARMUP,0,0x20,0,0x20,655360,PASS,,TEST
+20,04,Basic,Anomalie negativa,faza_1,4,196608,1310720,20.00000000,WARMUP,0,0x20,0,0x20,1310720,PASS,,TEST
+21,04,Basic,Anomalie negativa,faza_1,4,196608,1966080,30.00000000,WARMUP,0,0x20,0,0x20,1966080,PASS,,TEST
+22,04,Basic,Anomalie negativa,faza_1,4,196608,2621440,40.00000000,WARMUP,0,0x20,0,0x20,2621440,PASS,,TEST
+23,04,Basic,Anomalie negativa,faza_1,4,196608,-6553600,-100.00000000,ANOMALIE,-732715,0x03,-732715,0x03,-6553600,PASS,,TEST
+24,05-SETUP,SETUP,Reset logic prin schimbarea temporara a ferestrei,N=2,2,196608,0,0.00000000,WARMUP,0,0x20,0,0x20,0,PASS,,SETUP
+25,05,Basic,Mai multe actualizari normale,faza_1,4,196608,655360,10.00000000,WARMUP,0,0x20,0,0x20,655360,PASS,,TEST
+26,05,Basic,Mai multe actualizari normale,faza_1,4,196608,1310720,20.00000000,WARMUP,0,0x20,0,0x20,1310720,PASS,,TEST
+27,05,Basic,Mai multe actualizari normale,faza_1,4,196608,1966080,30.00000000,WARMUP,0,0x20,0,0x20,1966080,PASS,,TEST
+28,05,Basic,Mai multe actualizari normale,faza_1,4,196608,2621440,40.00000000,WARMUP,0,0x20,0,0x20,2621440,PASS,,TEST
+29,05,Basic,Mai multe actualizari normale,faza_1,4,196608,1638400,25.00000000,NORMAL,0,0x02,0,0x02,1638400,PASS,,TEST
+30,05,Basic,Mai multe actualizari normale,faza_1,4,196608,2293760,35.00000000,NORMAL,55388,0x02,55388,0x02,2293760,PASS,,TEST
+31,05,Basic,Mai multe actualizari normale,faza_1,4,196608,1310720,20.00000000,NORMAL,-146542,0x02,-146542,0x02,1310720,PASS,,TEST
+32,06-SETUP,SETUP,Reset logic prin schimbarea temporara a ferestrei,N=2,2,196608,0,0.00000000,WARMUP,0,0x20,0,0x20,0,PASS,,SETUP
+33,06,Basic,Anomalia pozitiva este exclusa din statistici,faza_1,4,196608,655360,10.00000000,WARMUP,0,0x20,0,0x20,655360,PASS,,TEST
+34,06,Basic,Anomalia pozitiva este exclusa din statistici,faza_1,4,196608,1310720,20.00000000,WARMUP,0,0x20,0,0x20,1310720,PASS,,TEST
+35,06,Basic,Anomalia pozitiva este exclusa din statistici,faza_1,4,196608,1966080,30.00000000,WARMUP,0,0x20,0,0x20,1966080,PASS,,TEST
+36,06,Basic,Anomalia pozitiva este exclusa din statistici,faza_1,4,196608,2621440,40.00000000,WARMUP,0,0x20,0,0x20,2621440,PASS,,TEST
+37,06,Basic,Anomalia pozitiva este exclusa din statistici,faza_1,4,196608,6553600,100.00000000,ANOMALIE,439629,0x03,439629,0x03,6553600,PASS,,TEST
+38,06,Basic,Anomalia pozitiva este exclusa din statistici,faza_1,4,196608,1966080,30.00000000,NORMAL,29308,0x02,29308,0x02,1966080,PASS,,TEST
+39,07-SETUP,SETUP,Reset logic prin schimbarea temporara a ferestrei,N=2,2,196608,0,0.00000000,WARMUP,0,0x20,0,0x20,0,PASS,,SETUP
+40,07,Basic,Anomalii pozitive consecutive,faza_1,4,196608,655360,10.00000000,WARMUP,0,0x20,0,0x20,655360,PASS,,TEST
+41,07,Basic,Anomalii pozitive consecutive,faza_1,4,196608,1310720,20.00000000,WARMUP,0,0x20,0,0x20,1310720,PASS,,TEST
+42,07,Basic,Anomalii pozitive consecutive,faza_1,4,196608,1966080,30.00000000,WARMUP,0,0x20,0,0x20,1966080,PASS,,TEST
+43,07,Basic,Anomalii pozitive consecutive,faza_1,4,196608,2621440,40.00000000,WARMUP,0,0x20,0,0x20,2621440,PASS,,TEST
+44,07,Basic,Anomalii pozitive consecutive,faza_1,4,196608,6553600,100.00000000,ANOMALIE,439629,0x03,439629,0x03,6553600,PASS,,TEST
+45,07,Basic,Anomalii pozitive consecutive,faza_1,4,196608,7864320,120.00000000,ANOMALIE,556863,0x03,556863,0x03,7864320,PASS,,TEST
+46,07,Basic,Anomalii pozitive consecutive,faza_1,4,196608,1966080,30.00000000,NORMAL,29308,0x02,29308,0x02,1966080,PASS,,TEST
+47,08-SETUP,SETUP,Reset logic prin schimbarea temporara a ferestrei,N=2,2,196608,0,0.00000000,WARMUP,0,0x20,0,0x20,0,PASS,,SETUP
+48,08,Basic,Anomalii negative consecutive,faza_1,4,196608,-2621440,-40.00000000,WARMUP,0,0x20,0,0x20,-2621440,PASS,,TEST
+49,08,Basic,Anomalii negative consecutive,faza_1,4,196608,-1966080,-30.00000000,WARMUP,0,0x20,0,0x20,-1966080,PASS,,TEST
+50,08,Basic,Anomalii negative consecutive,faza_1,4,196608,-1310720,-20.00000000,WARMUP,0,0x20,0,0x20,-1310720,PASS,,TEST
+51,08,Basic,Anomalii negative consecutive,faza_1,4,196608,-655360,-10.00000000,WARMUP,0,0x20,0,0x20,-655360,PASS,,TEST
+52,08,Basic,Anomalii negative consecutive,faza_1,4,196608,-6553600,-100.00000000,ANOMALIE,-439629,0x03,-439629,0x03,-6553600,PASS,,TEST
+53,08,Basic,Anomalii negative consecutive,faza_1,4,196608,-7864320,-120.00000000,ANOMALIE,-556863,0x03,-556863,0x03,-7864320,PASS,,TEST
+54,08,Basic,Anomalii negative consecutive,faza_1,4,196608,-1638400,-25.00000000,NORMAL,0,0x02,0,0x02,-1638400,PASS,,TEST
+55,09-SETUP,SETUP,Reset logic prin schimbarea temporara a ferestrei,N=2,2,196608,0,0.00000000,WARMUP,0,0x20,0,0x20,0,PASS,,SETUP
+56,09,Basic,Fereastra cu valori negative,faza_1,4,196608,-2621440,-40.00000000,WARMUP,0,0x20,0,0x20,-2621440,PASS,,TEST
+57,09,Basic,Fereastra cu valori negative,faza_1,4,196608,-1966080,-30.00000000,WARMUP,0,0x20,0,0x20,-1966080,PASS,,TEST
+58,09,Basic,Fereastra cu valori negative,faza_1,4,196608,-1310720,-20.00000000,WARMUP,0,0x20,0,0x20,-1310720,PASS,,TEST
+59,09,Basic,Fereastra cu valori negative,faza_1,4,196608,-655360,-10.00000000,WARMUP,0,0x20,0,0x20,-655360,PASS,,TEST
+60,09,Basic,Fereastra cu valori negative,faza_1,4,196608,-1638400,-25.00000000,NORMAL,0,0x02,0,0x02,-1638400,PASS,,TEST
+61,10-SETUP,SETUP,Reset logic prin schimbarea temporara a ferestrei,N=2,2,196608,0,0.00000000,WARMUP,0,0x20,0,0x20,0,PASS,,SETUP
+62,10,Basic,Revenire dupa un varf anomal,faza_1,4,196608,65536,1.00000000,WARMUP,0,0x20,0,0x20,65536,PASS,,TEST
+63,10,Basic,Revenire dupa un varf anomal,faza_1,4,196608,131072,2.00000000,WARMUP,0,0x20,0,0x20,131072,PASS,,TEST
+64,10,Basic,Revenire dupa un varf anomal,faza_1,4,196608,196608,3.00000000,WARMUP,0,0x20,0,0x20,196608,PASS,,TEST
+65,10,Basic,Revenire dupa un varf anomal,faza_1,4,196608,262144,4.00000000,WARMUP,0,0x20,0,0x20,262144,PASS,,TEST
+66,10,Basic,Revenire dupa un varf anomal,faza_1,4,196608,6553600,100.00000000,ANOMALIE,5715212,0x03,5715212,0x03,6553600,PASS,,TEST
+67,10,Basic,Revenire dupa un varf anomal,faza_1,4,196608,327680,5.00000000,NORMAL,146543,0x02,146543,0x02,327680,PASS,,TEST
+68,10,Basic,Revenire dupa un varf anomal,faza_1,4,196608,393216,6.00000000,NORMAL,146543,0x02,146543,0x02,393216,PASS,,TEST
+69,11,Configuration,Fereastra minima N=2,faza_1,2,196608,0,0.00000000,WARMUP,0,0x20,0,0x20,0,PASS,,TEST
+70,11,Configuration,Fereastra minima N=2,faza_1,2,196608,131072,2.00000000,WARMUP,0,0x20,0,0x20,131072,PASS,,TEST
+71,11,Configuration,Fereastra minima N=2,faza_1,2,196608,65536,1.00000000,NORMAL,0,0x02,0,0x02,65536,PASS,,TEST
+72,11,Configuration,Fereastra minima N=2,faza_1,2,196608,196608,3.00000000,NORMAL,196608,0x02,196608,0x02,196608,PASS,,TEST
+73,12,Configuration,Fereastra N=8,faza_1,8,196608,-262144,-4.00000000,WARMUP,0,0x20,0,0x20,-262144,PASS,,TEST
+74,12,Configuration,Fereastra N=8,faza_1,8,196608,-196608,-3.00000000,WARMUP,0,0x20,0,0x20,-196608,PASS,,TEST
+75,12,Configuration,Fereastra N=8,faza_1,8,196608,-131072,-2.00000000,WARMUP,0,0x20,0,0x20,-131072,PASS,,TEST
+76,12,Configuration,Fereastra N=8,faza_1,8,196608,-65536,-1.00000000,WARMUP,0,0x20,0,0x20,-65536,PASS,,TEST
+77,12,Configuration,Fereastra N=8,faza_1,8,196608,0,0.00000000,WARMUP,0,0x20,0,0x20,0,PASS,,TEST
+78,12,Configuration,Fereastra N=8,faza_1,8,196608,65536,1.00000000,WARMUP,0,0x20,0,0x20,65536,PASS,,TEST
+79,12,Configuration,Fereastra N=8,faza_1,8,196608,131072,2.00000000,WARMUP,0,0x20,0,0x20,131072,PASS,,TEST
+80,12,Configuration,Fereastra N=8,faza_1,8,196608,196608,3.00000000,WARMUP,0,0x20,0,0x20,196608,PASS,,TEST
+81,12,Configuration,Fereastra N=8,faza_1,8,196608,0,0.00000000,NORMAL,14301,0x02,14301,0x02,0,PASS,,TEST
+82,13,Configuration,Fereastra N=16,faza_1,16,196608,-524288,-8.00000000,WARMUP,0,0x20,0,0x20,-524288,PASS,,TEST
+83,13,Configuration,Fereastra N=16,faza_1,16,196608,-458752,-7.00000000,WARMUP,0,0x20,0,0x20,-458752,PASS,,TEST
+84,13,Configuration,Fereastra N=16,faza_1,16,196608,-393216,-6.00000000,WARMUP,0,0x20,0,0x20,-393216,PASS,,TEST
+85,13,Configuration,Fereastra N=16,faza_1,16,196608,-327680,-5.00000000,WARMUP,0,0x20,0,0x20,-327680,PASS,,TEST
+86,13,Configuration,Fereastra N=16,faza_1,16,196608,-262144,-4.00000000,WARMUP,0,0x20,0,0x20,-262144,PASS,,TEST
+87,13,Configuration,Fereastra N=16,faza_1,16,196608,-196608,-3.00000000,WARMUP,0,0x20,0,0x20,-196608,PASS,,TEST
+88,13,Configuration,Fereastra N=16,faza_1,16,196608,-131072,-2.00000000,WARMUP,0,0x20,0,0x20,-131072,PASS,,TEST
+89,13,Configuration,Fereastra N=16,faza_1,16,196608,-65536,-1.00000000,WARMUP,0,0x20,0,0x20,-65536,PASS,,TEST
+90,13,Configuration,Fereastra N=16,faza_1,16,196608,0,0.00000000,WARMUP,0,0x20,0,0x20,0,PASS,,TEST
+91,13,Configuration,Fereastra N=16,faza_1,16,196608,65536,1.00000000,WARMUP,0,0x20,0,0x20,65536,PASS,,TEST
+92,13,Configuration,Fereastra N=16,faza_1,16,196608,131072,2.00000000,WARMUP,0,0x20,0,0x20,131072,PASS,,TEST
+93,13,Configuration,Fereastra N=16,faza_1,16,196608,196608,3.00000000,WARMUP,0,0x20,0,0x20,196608,PASS,,TEST
+94,13,Configuration,Fereastra N=16,faza_1,16,196608,262144,4.00000000,WARMUP,0,0x20,0,0x20,262144,PASS,,TEST
+95,13,Configuration,Fereastra N=16,faza_1,16,196608,327680,5.00000000,WARMUP,0,0x20,0,0x20,327680,PASS,,TEST
+96,13,Configuration,Fereastra N=16,faza_1,16,196608,393216,6.00000000,WARMUP,0,0x20,0,0x20,393216,PASS,,TEST
+97,13,Configuration,Fereastra N=16,faza_1,16,196608,458752,7.00000000,WARMUP,0,0x20,0,0x20,458752,PASS,,TEST
+98,13,Configuration,Fereastra N=16,faza_1,16,196608,0,0.00000000,NORMAL,7108,0x02,7108,0x02,0,PASS,,TEST
+99,14,Configuration,Fereastra maxima N=64,faza_1,64,196608,-2097152,-32.00000000,WARMUP,0,0x20,0,0x20,-2097152,PASS,,TEST
+100,14,Configuration,Fereastra maxima N=64,faza_1,64,196608,-2031616,-31.00000000,WARMUP,0,0x20,0,0x20,-2031616,PASS,,TEST
+101,14,Configuration,Fereastra maxima N=64,faza_1,64,196608,-1966080,-30.00000000,WARMUP,0,0x20,0,0x20,-1966080,PASS,,TEST
+102,14,Configuration,Fereastra maxima N=64,faza_1,64,196608,-1900544,-29.00000000,WARMUP,0,0x20,0,0x20,-1900544,PASS,,TEST
+103,14,Configuration,Fereastra maxima N=64,faza_1,64,196608,-1835008,-28.00000000,WARMUP,0,0x20,0,0x20,-1835008,PASS,,TEST
+104,14,Configuration,Fereastra maxima N=64,faza_1,64,196608,-1769472,-27.00000000,WARMUP,0,0x20,0,0x20,-1769472,PASS,,TEST
+105,14,Configuration,Fereastra maxima N=64,faza_1,64,196608,-1703936,-26.00000000,WARMUP,0,0x20,0,0x20,-1703936,PASS,,TEST
+106,14,Configuration,Fereastra maxima N=64,faza_1,64,196608,-1638400,-25.00000000,WARMUP,0,0x20,0,0x20,-1638400,PASS,,TEST
+107,14,Configuration,Fereastra maxima N=64,faza_1,64,196608,-1572864,-24.00000000,WARMUP,0,0x20,0,0x20,-1572864,PASS,,TEST
+108,14,Configuration,Fereastra maxima N=64,faza_1,64,196608,-1507328,-23.00000000,WARMUP,0,0x20,0,0x20,-1507328,PASS,,TEST
+109,14,Configuration,Fereastra maxima N=64,faza_1,64,196608,-1441792,-22.00000000,WARMUP,0,0x20,0,0x20,-1441792,PASS,,TEST
+110,14,Configuration,Fereastra maxima N=64,faza_1,64,196608,-1376256,-21.00000000,WARMUP,0,0x20,0,0x20,-1376256,PASS,,TEST
+111,14,Configuration,Fereastra maxima N=64,faza_1,64,196608,-1310720,-20.00000000,WARMUP,0,0x20,0,0x20,-1310720,PASS,,TEST
+112,14,Configuration,Fereastra maxima N=64,faza_1,64,196608,-1245184,-19.00000000,WARMUP,0,0x20,0,0x20,-1245184,PASS,,TEST
+113,14,Configuration,Fereastra maxima N=64,faza_1,64,196608,-1179648,-18.00000000,WARMUP,0,0x20,0,0x20,-1179648,PASS,,TEST
+114,14,Configuration,Fereastra maxima N=64,faza_1,64,196608,-1114112,-17.00000000,WARMUP,0,0x20,0,0x20,-1114112,PASS,,TEST
+115,14,Configuration,Fereastra maxima N=64,faza_1,64,196608,-1048576,-16.00000000,WARMUP,0,0x20,0,0x20,-1048576,PASS,,TEST
+116,14,Configuration,Fereastra maxima N=64,faza_1,64,196608,-983040,-15.00000000,WARMUP,0,0x20,0,0x20,-983040,PASS,,TEST
+117,14,Configuration,Fereastra maxima N=64,faza_1,64,196608,-917504,-14.00000000,WARMUP,0,0x20,0,0x20,-917504,PASS,,TEST
+118,14,Configuration,Fereastra maxima N=64,faza_1,64,196608,-851968,-13.00000000,WARMUP,0,0x20,0,0x20,-851968,PASS,,TEST
+119,14,Configuration,Fereastra maxima N=64,faza_1,64,196608,-786432,-12.00000000,WARMUP,0,0x20,0,0x20,-786432,PASS,,TEST
+120,14,Configuration,Fereastra maxima N=64,faza_1,64,196608,-720896,-11.00000000,WARMUP,0,0x20,0,0x20,-720896,PASS,,TEST
+121,14,Configuration,Fereastra maxima N=64,faza_1,64,196608,-655360,-10.00000000,WARMUP,0,0x20,0,0x20,-655360,PASS,,TEST
+122,14,Configuration,Fereastra maxima N=64,faza_1,64,196608,-589824,-9.00000000,WARMUP,0,0x20,0,0x20,-589824,PASS,,TEST
+123,14,Configuration,Fereastra maxima N=64,faza_1,64,196608,-524288,-8.00000000,WARMUP,0,0x20,0,0x20,-524288,PASS,,TEST
+124,14,Configuration,Fereastra maxima N=64,faza_1,64,196608,-458752,-7.00000000,WARMUP,0,0x20,0,0x20,-458752,PASS,,TEST
+125,14,Configuration,Fereastra maxima N=64,faza_1,64,196608,-393216,-6.00000000,WARMUP,0,0x20,0,0x20,-393216,PASS,,TEST
+126,14,Configuration,Fereastra maxima N=64,faza_1,64,196608,-327680,-5.00000000,WARMUP,0,0x20,0,0x20,-327680,PASS,,TEST
+127,14,Configuration,Fereastra maxima N=64,faza_1,64,196608,-262144,-4.00000000,WARMUP,0,0x20,0,0x20,-262144,PASS,,TEST
+128,14,Configuration,Fereastra maxima N=64,faza_1,64,196608,-196608,-3.00000000,WARMUP,0,0x20,0,0x20,-196608,PASS,,TEST
+129,14,Configuration,Fereastra maxima N=64,faza_1,64,196608,-131072,-2.00000000,WARMUP,0,0x20,0,0x20,-131072,PASS,,TEST
+130,14,Configuration,Fereastra maxima N=64,faza_1,64,196608,-65536,-1.00000000,WARMUP,0,0x20,0,0x20,-65536,PASS,,TEST
+131,14,Configuration,Fereastra maxima N=64,faza_1,64,196608,0,0.00000000,WARMUP,0,0x20,0,0x20,0,PASS,,TEST
+132,14,Configuration,Fereastra maxima N=64,faza_1,64,196608,65536,1.00000000,WARMUP,0,0x20,0,0x20,65536,PASS,,TEST
+133,14,Configuration,Fereastra maxima N=64,faza_1,64,196608,131072,2.00000000,WARMUP,0,0x20,0,0x20,131072,PASS,,TEST
+134,14,Configuration,Fereastra maxima N=64,faza_1,64,196608,196608,3.00000000,WARMUP,0,0x20,0,0x20,196608,PASS,,TEST
+135,14,Configuration,Fereastra maxima N=64,faza_1,64,196608,262144,4.00000000,WARMUP,0,0x20,0,0x20,262144,PASS,,TEST
+136,14,Configuration,Fereastra maxima N=64,faza_1,64,196608,327680,5.00000000,WARMUP,0,0x20,0,0x20,327680,PASS,,TEST
+137,14,Configuration,Fereastra maxima N=64,faza_1,64,196608,393216,6.00000000,WARMUP,0,0x20,0,0x20,393216,PASS,,TEST
+138,14,Configuration,Fereastra maxima N=64,faza_1,64,196608,458752,7.00000000,WARMUP,0,0x20,0,0x20,458752,PASS,,TEST
+139,14,Configuration,Fereastra maxima N=64,faza_1,64,196608,524288,8.00000000,WARMUP,0,0x20,0,0x20,524288,PASS,,TEST
+140,14,Configuration,Fereastra maxima N=64,faza_1,64,196608,589824,9.00000000,WARMUP,0,0x20,0,0x20,589824,PASS,,TEST
+141,14,Configuration,Fereastra maxima N=64,faza_1,64,196608,655360,10.00000000,WARMUP,0,0x20,0,0x20,655360,PASS,,TEST
+142,14,Configuration,Fereastra maxima N=64,faza_1,64,196608,720896,11.00000000,WARMUP,0,0x20,0,0x20,720896,PASS,,TEST
+143,14,Configuration,Fereastra maxima N=64,faza_1,64,196608,786432,12.00000000,WARMUP,0,0x20,0,0x20,786432,PASS,,TEST
+144,14,Configuration,Fereastra maxima N=64,faza_1,64,196608,851968,13.00000000,WARMUP,0,0x20,0,0x20,851968,PASS,,TEST
+145,14,Configuration,Fereastra maxima N=64,faza_1,64,196608,917504,14.00000000,WARMUP,0,0x20,0,0x20,917504,PASS,,TEST
+146,14,Configuration,Fereastra maxima N=64,faza_1,64,196608,983040,15.00000000,WARMUP,0,0x20,0,0x20,983040,PASS,,TEST
+147,14,Configuration,Fereastra maxima N=64,faza_1,64,196608,1048576,16.00000000,WARMUP,0,0x20,0,0x20,1048576,PASS,,TEST
+148,14,Configuration,Fereastra maxima N=64,faza_1,64,196608,1114112,17.00000000,WARMUP,0,0x20,0,0x20,1114112,PASS,,TEST
+149,14,Configuration,Fereastra maxima N=64,faza_1,64,196608,1179648,18.00000000,WARMUP,0,0x20,0,0x20,1179648,PASS,,TEST
+150,14,Configuration,Fereastra maxima N=64,faza_1,64,196608,1245184,19.00000000,WARMUP,0,0x20,0,0x20,1245184,PASS,,TEST
+151,14,Configuration,Fereastra maxima N=64,faza_1,64,196608,1310720,20.00000000,WARMUP,0,0x20,0,0x20,1310720,PASS,,TEST
+152,14,Configuration,Fereastra maxima N=64,faza_1,64,196608,1376256,21.00000000,WARMUP,0,0x20,0,0x20,1376256,PASS,,TEST
+153,14,Configuration,Fereastra maxima N=64,faza_1,64,196608,1441792,22.00000000,WARMUP,0,0x20,0,0x20,1441792,PASS,,TEST
+154,14,Configuration,Fereastra maxima N=64,faza_1,64,196608,1507328,23.00000000,WARMUP,0,0x20,0,0x20,1507328,PASS,,TEST
+155,14,Configuration,Fereastra maxima N=64,faza_1,64,196608,1572864,24.00000000,WARMUP,0,0x20,0,0x20,1572864,PASS,,TEST
+156,14,Configuration,Fereastra maxima N=64,faza_1,64,196608,1638400,25.00000000,WARMUP,0,0x20,0,0x20,1638400,PASS,,TEST
+157,14,Configuration,Fereastra maxima N=64,faza_1,64,196608,1703936,26.00000000,WARMUP,0,0x20,0,0x20,1703936,PASS,,TEST
+158,14,Configuration,Fereastra maxima N=64,faza_1,64,196608,1769472,27.00000000,WARMUP,0,0x20,0,0x20,1769472,PASS,,TEST
+159,14,Configuration,Fereastra maxima N=64,faza_1,64,196608,1835008,28.00000000,WARMUP,0,0x20,0,0x20,1835008,PASS,,TEST
+160,14,Configuration,Fereastra maxima N=64,faza_1,64,196608,1900544,29.00000000,WARMUP,0,0x20,0,0x20,1900544,PASS,,TEST
+161,14,Configuration,Fereastra maxima N=64,faza_1,64,196608,1966080,30.00000000,WARMUP,0,0x20,0,0x20,1966080,PASS,,TEST
+162,14,Configuration,Fereastra maxima N=64,faza_1,64,196608,2031616,31.00000000,WARMUP,0,0x20,0,0x20,2031616,PASS,,TEST
+163,14,Configuration,Fereastra maxima N=64,faza_1,64,196608,0,0.00000000,NORMAL,1773,0x02,1773,0x02,0,PASS,,TEST
+164,14,Configuration,Fereastra maxima N=64,faza_1,64,196608,65536,1.00000000,NORMAL,3632,0x02,3632,0x02,65536,PASS,,TEST
+165,15,Configuration,Configuratie invalida N=0,faza_1,0,196608,458752,7.00000000,CONFIG_INVALIDA,0,0x10,0,0x10,458752,PASS,,TEST
+166,16,Configuration,Configuratie invalida N=1,faza_1,1,196608,458752,7.00000000,CONFIG_INVALIDA,0,0x10,0,0x10,458752,PASS,,TEST
+167,17,Configuration,Configuratie invalida N=65,faza_1,65,196608,458752,7.00000000,CONFIG_INVALIDA,0,0x10,0,0x10,458752,PASS,,TEST
+168,18,Configuration,Prag negativ - configuratie invalida,faza_1,4,-32768,458752,7.00000000,CONFIG_INVALIDA,0,0x10,0,0x10,458752,PASS,,TEST
+169,19,Threshold,Prag T=0,faza_1,4,0,655360,10.00000000,WARMUP,0,0x20,0,0x20,655360,PASS,,TEST
+170,19,Threshold,Prag T=0,faza_1,4,0,1310720,20.00000000,WARMUP,0,0x20,0,0x20,1310720,PASS,,TEST
+171,19,Threshold,Prag T=0,faza_1,4,0,1966080,30.00000000,WARMUP,0,0x20,0,0x20,1966080,PASS,,TEST
+172,19,Threshold,Prag T=0,faza_1,4,0,2621440,40.00000000,WARMUP,0,0x20,0,0x20,2621440,PASS,,TEST
+173,19,Threshold,Prag T=0,faza_1,4,0,1638400,25.00000000,NORMAL,0,0x02,0,0x02,1638400,PASS,,TEST
+174,20-SETUP,SETUP,Reset logic prin schimbarea temporara a ferestrei,N=2,2,65536,0,0.00000000,WARMUP,0,0x20,0,0x20,0,PASS,,SETUP
+175,20,Threshold,Prag T=1,faza_1,4,65536,655360,10.00000000,WARMUP,0,0x20,0,0x20,655360,PASS,,TEST
+176,20,Threshold,Prag T=1,faza_1,4,65536,1310720,20.00000000,WARMUP,0,0x20,0,0x20,1310720,PASS,,TEST
+177,20,Threshold,Prag T=1,faza_1,4,65536,1966080,30.00000000,WARMUP,0,0x20,0,0x20,1966080,PASS,,TEST
+178,20,Threshold,Prag T=1,faza_1,4,65536,2621440,40.00000000,WARMUP,0,0x20,0,0x20,2621440,PASS,,TEST
+179,20,Threshold,Prag T=1,faza_1,4,65536,1966080,30.00000000,NORMAL,29308,0x02,29308,0x02,1966080,PASS,,TEST
+180,21-SETUP,SETUP,Reset logic prin schimbarea temporara a ferestrei,N=2,2,131072,0,0.00000000,WARMUP,0,0x20,0,0x20,0,PASS,,SETUP
+181,21,Threshold,Prag T=2,faza_1,4,131072,655360,10.00000000,WARMUP,0,0x20,0,0x20,655360,PASS,,TEST
+182,21,Threshold,Prag T=2,faza_1,4,131072,1310720,20.00000000,WARMUP,0,0x20,0,0x20,1310720,PASS,,TEST
+183,21,Threshold,Prag T=2,faza_1,4,131072,1966080,30.00000000,WARMUP,0,0x20,0,0x20,1966080,PASS,,TEST
+184,21,Threshold,Prag T=2,faza_1,4,131072,2621440,40.00000000,WARMUP,0,0x20,0,0x20,2621440,PASS,,TEST
+185,21,Threshold,Prag T=2,faza_1,4,131072,6553600,100.00000000,ANOMALIE,439629,0x03,439629,0x03,6553600,PASS,,TEST
+186,22-SETUP,SETUP,Reset logic prin schimbarea temporara a ferestrei,N=2,2,196608,0,0.00000000,WARMUP,0,0x20,0,0x20,0,PASS,,SETUP
+187,22,Threshold,Prag T=3,faza_1,4,196608,655360,10.00000000,WARMUP,0,0x20,0,0x20,655360,PASS,,TEST
+188,22,Threshold,Prag T=3,faza_1,4,196608,1310720,20.00000000,WARMUP,0,0x20,0,0x20,1310720,PASS,,TEST
+189,22,Threshold,Prag T=3,faza_1,4,196608,1966080,30.00000000,WARMUP,0,0x20,0,0x20,1966080,PASS,,TEST
+190,22,Threshold,Prag T=3,faza_1,4,196608,2621440,40.00000000,WARMUP,0,0x20,0,0x20,2621440,PASS,,TEST
+191,22,Threshold,Prag T=3,faza_1,4,196608,6553600,100.00000000,ANOMALIE,439629,0x03,439629,0x03,6553600,PASS,,TEST
+192,23-SETUP,SETUP,Reset logic prin schimbarea temporara a ferestrei,N=2,2,32768,0,0.00000000,WARMUP,0,0x20,0,0x20,0,PASS,,SETUP
+193,23,Threshold,Prag fractionar T=0.5,faza_1,4,32768,655360,10.00000000,WARMUP,0,0x20,0,0x20,655360,PASS,,TEST
+194,23,Threshold,Prag fractionar T=0.5,faza_1,4,32768,1310720,20.00000000,WARMUP,0,0x20,0,0x20,1310720,PASS,,TEST
+195,23,Threshold,Prag fractionar T=0.5,faza_1,4,32768,1966080,30.00000000,WARMUP,0,0x20,0,0x20,1966080,PASS,,TEST
+196,23,Threshold,Prag fractionar T=0.5,faza_1,4,32768,2621440,40.00000000,WARMUP,0,0x20,0,0x20,2621440,PASS,,TEST
+197,23,Threshold,Prag fractionar T=0.5,faza_1,4,32768,1638400,25.00000000,NORMAL,0,0x02,0,0x02,1638400,PASS,,TEST
+198,24,Threshold,Prag fractionar T=1.25,faza_1,2,81920,0,0.00000000,WARMUP,0,0x20,0,0x20,0,PASS,,TEST
+199,24,Threshold,Prag fractionar T=1.25,faza_1,2,81920,131072,2.00000000,WARMUP,0,0x20,0,0x20,131072,PASS,,TEST
+200,24,Threshold,Prag fractionar T=1.25,faza_1,2,81920,196608,3.00000000,ANOMALIE,131072,0x03,131072,0x03,196608,PASS,,TEST
+201,25-SETUP,SETUP,Reset logic prin schimbarea temporara a ferestrei,N=3,3,65536,0,0.00000000,WARMUP,0,0x20,0,0x20,0,PASS,,SETUP
+202,25,Threshold,Egalitate exacta |Z|=T,faza_1,2,65536,0,0.00000000,WARMUP,0,0x20,0,0x20,0,PASS,,TEST
+203,25,Threshold,Egalitate exacta |Z|=T,faza_1,2,65536,131072,2.00000000,WARMUP,0,0x20,0,0x20,131072,PASS,,TEST
+204,25,Threshold,Egalitate exacta |Z|=T,faza_1,2,65536,131072,2.00000000,NORMAL,65536,0x02,65536,0x02,131072,PASS,,TEST
+205,26,Numeric,Valori negative fractionare,faza_1,4,196608,-262144,-4.00000000,WARMUP,0,0x20,0,0x20,-262144,PASS,,TEST
+206,26,Numeric,Valori negative fractionare,faza_1,4,196608,-131072,-2.00000000,WARMUP,0,0x20,0,0x20,-131072,PASS,,TEST
+207,26,Numeric,Valori negative fractionare,faza_1,4,196608,0,0.00000000,WARMUP,0,0x20,0,0x20,0,PASS,,TEST
+208,26,Numeric,Valori negative fractionare,faza_1,4,196608,131072,2.00000000,WARMUP,0,0x20,0,0x20,131072,PASS,,TEST
+209,26,Numeric,Valori negative fractionare,faza_1,4,196608,-65536,-1.00000000,NORMAL,0,0x02,0,0x02,-65536,PASS,,TEST
+210,27-SETUP,SETUP,Reset logic prin schimbarea temporara a ferestrei,N=2,2,196608,0,0.00000000,WARMUP,0,0x20,0,0x20,0,PASS,,SETUP
+211,27,Numeric,Valori pozitive fractionare,faza_1,4,196608,32768,0.50000000,WARMUP,0,0x20,0,0x20,32768,PASS,,TEST
+212,27,Numeric,Valori pozitive fractionare,faza_1,4,196608,98304,1.50000000,WARMUP,0,0x20,0,0x20,98304,PASS,,TEST
+213,27,Numeric,Valori pozitive fractionare,faza_1,4,196608,163840,2.50000000,WARMUP,0,0x20,0,0x20,163840,PASS,,TEST
+214,27,Numeric,Valori pozitive fractionare,faza_1,4,196608,229376,3.50000000,WARMUP,0,0x20,0,0x20,229376,PASS,,TEST
+215,27,Numeric,Valori pozitive fractionare,faza_1,4,196608,131072,2.00000000,NORMAL,0,0x02,0,0x02,131072,PASS,,TEST
+216,28-SETUP,SETUP,Reset logic prin schimbarea temporara a ferestrei,N=2,2,196608,0,0.00000000,WARMUP,0,0x20,0,0x20,0,PASS,,SETUP
+217,28,Numeric,Rezolutie de un LSB,faza_1,4,196608,1,0.00001526,WARMUP,0,0x20,0,0x20,1,PASS,,TEST
+218,28,Numeric,Rezolutie de un LSB,faza_1,4,196608,2,0.00003052,WARMUP,0,0x20,0,0x20,2,PASS,,TEST
+219,28,Numeric,Rezolutie de un LSB,faza_1,4,196608,3,0.00004578,WARMUP,0,0x20,0,0x20,3,PASS,,TEST
+220,28,Numeric,Rezolutie de un LSB,faza_1,4,196608,4,0.00006104,WARMUP,0,0x20,0,0x20,4,PASS,,TEST
+221,28,Numeric,Rezolutie de un LSB,faza_1,4,196608,3,0.00004578,SIGMA_ZERO,0,0x05,0,0x05,3,PASS,,TEST
+222,29-SETUP,SETUP,Reset logic prin schimbarea temporara a ferestrei,N=2,2,196608,0,0.00000000,WARMUP,0,0x20,0,0x20,0,PASS,,SETUP
+223,29,Numeric,Valori foarte apropiate de zero,faza_1,4,196608,-2,-0.00003052,WARMUP,0,0x20,0,0x20,-2,PASS,,TEST
+224,29,Numeric,Valori foarte apropiate de zero,faza_1,4,196608,-1,-0.00001526,WARMUP,0,0x20,0,0x20,-1,PASS,,TEST
+225,29,Numeric,Valori foarte apropiate de zero,faza_1,4,196608,1,0.00001526,WARMUP,0,0x20,0,0x20,1,PASS,,TEST
+226,29,Numeric,Valori foarte apropiate de zero,faza_1,4,196608,2,0.00003052,WARMUP,0,0x20,0,0x20,2,PASS,,TEST
+227,29,Numeric,Valori foarte apropiate de zero,faza_1,4,196608,0,0.00000000,SIGMA_ZERO,0,0x05,0,0x05,0,PASS,,TEST
+228,30-SETUP,SETUP,Reset logic prin schimbarea temporara a ferestrei,N=2,2,196608,0,0.00000000,WARMUP,0,0x20,0,0x20,0,PASS,,SETUP
+229,30,Numeric,Esantioane cu semne mixte,faza_1,4,196608,-655360,-10.00000000,WARMUP,0,0x20,0,0x20,-655360,PASS,,TEST
+230,30,Numeric,Esantioane cu semne mixte,faza_1,4,196608,-65536,-1.00000000,WARMUP,0,0x20,0,0x20,-65536,PASS,,TEST
+231,30,Numeric,Esantioane cu semne mixte,faza_1,4,196608,131072,2.00000000,WARMUP,0,0x20,0,0x20,131072,PASS,,TEST
+232,30,Numeric,Esantioane cu semne mixte,faza_1,4,196608,589824,9.00000000,WARMUP,0,0x20,0,0x20,589824,PASS,,TEST
+233,30,Numeric,Esantioane cu semne mixte,faza_1,4,196608,262144,4.00000000,NORMAL,38442,0x02,38442,0x02,262144,PASS,,TEST
+234,31-SETUP,SETUP,Reset logic prin schimbarea temporara a ferestrei,N=2,2,196608,0,0.00000000,WARMUP,0,0x20,0,0x20,0,PASS,,SETUP
+235,31,Numeric,Aproape de limita pozitiva Q15.16,faza_1,4,196608,1966080000,30000.00000000,WARMUP,0,0x20,0,0x20,1966080000,PASS,,TEST
+236,31,Numeric,Aproape de limita pozitiva Q15.16,faza_1,4,196608,1966145536,30001.00000000,WARMUP,0,0x20,0,0x20,1966145536,PASS,,TEST
+237,31,Numeric,Aproape de limita pozitiva Q15.16,faza_1,4,196608,1966211072,30002.00000000,WARMUP,0,0x20,0,0x20,1966211072,PASS,,TEST
+238,31,Numeric,Aproape de limita pozitiva Q15.16,faza_1,4,196608,1966276608,30003.00000000,WARMUP,0,0x20,0,0x20,1966276608,PASS,,TEST
+239,31,Numeric,Aproape de limita pozitiva Q15.16,faza_1,4,196608,1966342144,30004.00000000,NORMAL,146543,0x02,146543,0x02,1966342144,PASS,,TEST
+240,32-SETUP,SETUP,Reset logic prin schimbarea temporara a ferestrei,N=2,2,196608,0,0.00000000,WARMUP,0,0x20,0,0x20,0,PASS,,SETUP
+241,32,Numeric,Aproape de limita negativa Q15.16,faza_1,4,196608,-2147483648,-32768.00000000,WARMUP,0,0x20,0,0x20,-2147483648,PASS,,TEST
+242,32,Numeric,Aproape de limita negativa Q15.16,faza_1,4,196608,-2147418112,-32767.00000000,WARMUP,0,0x20,0,0x20,-2147418112,PASS,,TEST
+243,32,Numeric,Aproape de limita negativa Q15.16,faza_1,4,196608,-2147352576,-32766.00000000,WARMUP,0,0x20,0,0x20,-2147352576,PASS,,TEST
+244,32,Numeric,Aproape de limita negativa Q15.16,faza_1,4,196608,-2147287040,-32765.00000000,WARMUP,0,0x20,0,0x20,-2147287040,PASS,,TEST
+245,32,Numeric,Aproape de limita negativa Q15.16,faza_1,4,196608,-2147221504,-32764.00000000,NORMAL,146543,0x02,146543,0x02,-2147221504,PASS,,TEST
+246,33-SETUP,SETUP,Reset logic prin schimbarea temporara a ferestrei,N=2,2,196608,0,0.00000000,WARMUP,0,0x20,0,0x20,0,PASS,,SETUP
+247,33,Numeric,Overflow la diferenta x-minus-media,faza_1,4,196608,-1310720000,-20000.00000000,WARMUP,0,0x20,0,0x20,-1310720000,PASS,,TEST
+248,33,Numeric,Overflow la diferenta x-minus-media,faza_1,4,196608,-1310720000,-20000.00000000,WARMUP,0,0x20,0,0x20,-1310720000,PASS,,TEST
+249,33,Numeric,Overflow la diferenta x-minus-media,faza_1,4,196608,-1310720000,-20000.00000000,WARMUP,0,0x20,0,0x20,-1310720000,PASS,,TEST
+250,33,Numeric,Overflow la diferenta x-minus-media,faza_1,4,196608,-1310720000,-20000.00000000,WARMUP,0,0x20,0,0x20,-1310720000,PASS,,TEST
+251,33,Numeric,Overflow la diferenta x-minus-media,faza_1,4,196608,1310720000,20000.00000000,OVERFLOW,0,0x09,0,0x09,1310720000,PASS,,TEST
+252,34-SETUP,SETUP,Reset logic prin schimbarea temporara a ferestrei,N=2,2,196608,0,0.00000000,WARMUP,0,0x20,0,0x20,0,PASS,,SETUP
+253,34,Numeric,Deviatie standard zero,faza_1,4,196608,327680,5.00000000,WARMUP,0,0x20,0,0x20,327680,PASS,,TEST
+254,34,Numeric,Deviatie standard zero,faza_1,4,196608,327680,5.00000000,WARMUP,0,0x20,0,0x20,327680,PASS,,TEST
+255,34,Numeric,Deviatie standard zero,faza_1,4,196608,327680,5.00000000,WARMUP,0,0x20,0,0x20,327680,PASS,,TEST
+256,34,Numeric,Deviatie standard zero,faza_1,4,196608,327680,5.00000000,WARMUP,0,0x20,0,0x20,327680,PASS,,TEST
+257,34,Numeric,Deviatie standard zero,faza_1,4,196608,327680,5.00000000,SIGMA_ZERO,0,0x04,0,0x04,327680,PASS,,TEST
+258,34,Numeric,Deviatie standard zero,faza_1,4,196608,393216,6.00000000,SIGMA_ZERO,0,0x05,0,0x05,393216,PASS,,TEST
+259,35-SETUP,SETUP,Reset logic prin schimbarea temporara a ferestrei,N=2,2,196608,0,0.00000000,WARMUP,0,0x20,0,0x20,0,PASS,,SETUP
+260,35,Numeric,Trunchiere fixed-point pe valori fractionare,faza_1,4,196608,-65537,-1.00001526,WARMUP,0,0x20,0,0x20,-65537,PASS,,TEST
+261,35,Numeric,Trunchiere fixed-point pe valori fractionare,faza_1,4,196608,-32769,-0.50001526,WARMUP,0,0x20,0,0x20,-32769,PASS,,TEST
+262,35,Numeric,Trunchiere fixed-point pe valori fractionare,faza_1,4,196608,32769,0.50001526,WARMUP,0,0x20,0,0x20,32769,PASS,,TEST
+263,35,Numeric,Trunchiere fixed-point pe valori fractionare,faza_1,4,196608,65537,1.00001526,WARMUP,0,0x20,0,0x20,65537,PASS,,TEST
+264,35,Numeric,Trunchiere fixed-point pe valori fractionare,faza_1,4,196608,16384,0.25000000,NORMAL,20725,0x02,20725,0x02,16384,PASS,,TEST
+265,36-SETUP,SETUP,Reset logic prin schimbarea temporara a ferestrei,N=2,2,196608,0,0.00000000,WARMUP,0,0x20,0,0x20,0,PASS,,SETUP
+266,36,Sliding window,Eliminarea succesiva a celui mai vechi esantion,faza_1,4,196608,65536,1.00000000,WARMUP,0,0x20,0,0x20,65536,PASS,,TEST
+267,36,Sliding window,Eliminarea succesiva a celui mai vechi esantion,faza_1,4,196608,131072,2.00000000,WARMUP,0,0x20,0,0x20,131072,PASS,,TEST
+268,36,Sliding window,Eliminarea succesiva a celui mai vechi esantion,faza_1,4,196608,196608,3.00000000,WARMUP,0,0x20,0,0x20,196608,PASS,,TEST
+269,36,Sliding window,Eliminarea succesiva a celui mai vechi esantion,faza_1,4,196608,262144,4.00000000,WARMUP,0,0x20,0,0x20,262144,PASS,,TEST
+270,36,Sliding window,Eliminarea succesiva a celui mai vechi esantion,faza_1,4,196608,327680,5.00000000,NORMAL,146543,0x02,146543,0x02,327680,PASS,,TEST
+271,36,Sliding window,Eliminarea succesiva a celui mai vechi esantion,faza_1,4,196608,393216,6.00000000,NORMAL,146543,0x02,146543,0x02,393216,PASS,,TEST
+272,36,Sliding window,Eliminarea succesiva a celui mai vechi esantion,faza_1,4,196608,458752,7.00000000,NORMAL,146543,0x02,146543,0x02,458752,PASS,,TEST
+273,36,Sliding window,Eliminarea succesiva a celui mai vechi esantion,faza_1,4,196608,524288,8.00000000,NORMAL,146543,0x02,146543,0x02,524288,PASS,,TEST
+274,37-SETUP,SETUP,Reset logic prin schimbarea temporara a ferestrei,N=2,2,196608,0,0.00000000,WARMUP,0,0x20,0,0x20,0,PASS,,SETUP
+275,37,Sliding window,Efectul eliminarii valorilor vechi asupra mediei,faza_1,4,196608,0,0.00000000,WARMUP,0,0x20,0,0x20,0,PASS,,TEST
+276,37,Sliding window,Efectul eliminarii valorilor vechi asupra mediei,faza_1,4,196608,0,0.00000000,WARMUP,0,0x20,0,0x20,0,PASS,,TEST
+277,37,Sliding window,Efectul eliminarii valorilor vechi asupra mediei,faza_1,4,196608,0,0.00000000,WARMUP,0,0x20,0,0x20,0,PASS,,TEST
+278,37,Sliding window,Efectul eliminarii valorilor vechi asupra mediei,faza_1,4,196608,6553600,100.00000000,WARMUP,0,0x20,0,0x20,6553600,PASS,,TEST
+279,37,Sliding window,Efectul eliminarii valorilor vechi asupra mediei,faza_1,4,196608,0,0.00000000,NORMAL,-37837,0x02,-37837,0x02,0,PASS,,TEST
+280,37,Sliding window,Efectul eliminarii valorilor vechi asupra mediei,faza_1,4,196608,0,0.00000000,NORMAL,-37837,0x02,-37837,0x02,0,PASS,,TEST
+281,37,Sliding window,Efectul eliminarii valorilor vechi asupra mediei,faza_1,4,196608,0,0.00000000,NORMAL,-37837,0x02,-37837,0x02,0,PASS,,TEST
+282,37,Sliding window,Efectul eliminarii valorilor vechi asupra mediei,faza_1,4,196608,0,0.00000000,NORMAL,-37837,0x02,-37837,0x02,0,PASS,,TEST
+283,38-SETUP,SETUP,Reset logic prin schimbarea temporara a ferestrei,N=2,2,196608,0,0.00000000,WARMUP,0,0x20,0,0x20,0,PASS,,SETUP
+284,38,Sliding window,Anomalia nu intra in fereastra glisanta,faza_1,4,196608,655360,10.00000000,WARMUP,0,0x20,0,0x20,655360,PASS,,TEST
+285,38,Sliding window,Anomalia nu intra in fereastra glisanta,faza_1,4,196608,1310720,20.00000000,WARMUP,0,0x20,0,0x20,1310720,PASS,,TEST
+286,38,Sliding window,Anomalia nu intra in fereastra glisanta,faza_1,4,196608,1966080,30.00000000,WARMUP,0,0x20,0,0x20,1966080,PASS,,TEST
+287,38,Sliding window,Anomalia nu intra in fereastra glisanta,faza_1,4,196608,2621440,40.00000000,WARMUP,0,0x20,0,0x20,2621440,PASS,,TEST
+288,38,Sliding window,Anomalia nu intra in fereastra glisanta,faza_1,4,196608,6553600,100.00000000,ANOMALIE,439629,0x03,439629,0x03,6553600,PASS,,TEST
+289,38,Sliding window,Anomalia nu intra in fereastra glisanta,faza_1,4,196608,1966080,30.00000000,NORMAL,29308,0x02,29308,0x02,1966080,PASS,,TEST
+290,38,Sliding window,Anomalia nu intra in fereastra glisanta,faza_1,4,196608,1638400,25.00000000,NORMAL,-46341,0x02,-46341,0x02,1638400,PASS,,TEST
+291,39-SETUP,SETUP,Reset logic prin schimbarea temporara a ferestrei,N=2,2,196608,0,0.00000000,WARMUP,0,0x20,0,0x20,0,PASS,,SETUP
+292,39,Sliding window,Pointer circular dupa anomalii consecutive,faza_1,4,196608,0,0.00000000,WARMUP,0,0x20,0,0x20,0,PASS,,TEST
+293,39,Sliding window,Pointer circular dupa anomalii consecutive,faza_1,4,196608,65536,1.00000000,WARMUP,0,0x20,0,0x20,65536,PASS,,TEST
+294,39,Sliding window,Pointer circular dupa anomalii consecutive,faza_1,4,196608,131072,2.00000000,WARMUP,0,0x20,0,0x20,131072,PASS,,TEST
+295,39,Sliding window,Pointer circular dupa anomalii consecutive,faza_1,4,196608,196608,3.00000000,WARMUP,0,0x20,0,0x20,196608,PASS,,TEST
+296,39,Sliding window,Pointer circular dupa anomalii consecutive,faza_1,4,196608,6553600,100.00000000,ANOMALIE,5773829,0x03,5773829,0x03,6553600,PASS,,TEST
+297,39,Sliding window,Pointer circular dupa anomalii consecutive,faza_1,4,196608,-6553600,-100.00000000,ANOMALIE,-5949682,0x03,-5949682,0x03,-6553600,PASS,,TEST
+298,39,Sliding window,Pointer circular dupa anomalii consecutive,faza_1,4,196608,131072,2.00000000,NORMAL,29308,0x02,29308,0x02,131072,PASS,,TEST
+299,39,Sliding window,Pointer circular dupa anomalii consecutive,faza_1,4,196608,196608,3.00000000,NORMAL,92683,0x02,92683,0x02,196608,PASS,,TEST
+300,39,Sliding window,Pointer circular dupa anomalii consecutive,faza_1,4,196608,262144,4.00000000,ANOMALIE,196610,0x03,196610,0x03,262144,PASS,,TEST
+301,39,Sliding window,Pointer circular dupa anomalii consecutive,faza_1,4,196608,327680,5.00000000,ANOMALIE,327682,0x03,327682,0x03,327680,PASS,,TEST
+302,39,Sliding window,Pointer circular dupa anomalii consecutive,faza_1,4,196608,393216,6.00000000,ANOMALIE,458754,0x03,458754,0x03,393216,PASS,,TEST
+303,40-SETUP,SETUP,Reset logic prin schimbarea temporara a ferestrei,N=2,2,196608,0,0.00000000,WARMUP,0,0x20,0,0x20,0,PASS,,SETUP
+304,40,Sliding window,Schimbarea pragului fara resetarea statisticilor,prag initial,4,196608,655360,10.00000000,WARMUP,0,0x20,0,0x20,655360,PASS,,TEST
+305,40,Sliding window,Schimbarea pragului fara resetarea statisticilor,prag initial,4,196608,1310720,20.00000000,WARMUP,0,0x20,0,0x20,1310720,PASS,,TEST
+306,40,Sliding window,Schimbarea pragului fara resetarea statisticilor,prag initial,4,196608,1966080,30.00000000,WARMUP,0,0x20,0,0x20,1966080,PASS,,TEST
+307,40,Sliding window,Schimbarea pragului fara resetarea statisticilor,prag initial,4,196608,2621440,40.00000000,WARMUP,0,0x20,0,0x20,2621440,PASS,,TEST
+308,40,Sliding window,Schimbarea pragului fara resetarea statisticilor,prag initial,4,196608,6553600,100.00000000,ANOMALIE,439629,0x03,439629,0x03,6553600,PASS,,TEST
+309,40,Sliding window,Schimbarea pragului fara resetarea statisticilor,prag marit,4,1310720,6553600,100.00000000,NORMAL,439629,0x02,439629,0x02,6553600,PASS,,TEST
+310,40,Sliding window,Schimbarea pragului fara resetarea statisticilor,prag coborat,4,0,1966080,30.00000000,ANOMALIE,-36847,0x03,-36847,0x03,1966080,PASS,,TEST
+311,41-SETUP,SETUP,Reset logic prin schimbarea temporara a ferestrei,N=2,2,196608,0,0.00000000,WARMUP,0,0x20,0,0x20,0,PASS,,SETUP
+312,41,Sliding window,Reconfigurare N=4 catre N=8,fereastra initiala,4,196608,65536,1.00000000,WARMUP,0,0x20,0,0x20,65536,PASS,,TEST
+313,41,Sliding window,Reconfigurare N=4 catre N=8,fereastra initiala,4,196608,131072,2.00000000,WARMUP,0,0x20,0,0x20,131072,PASS,,TEST
+314,41,Sliding window,Reconfigurare N=4 catre N=8,fereastra initiala,4,196608,196608,3.00000000,WARMUP,0,0x20,0,0x20,196608,PASS,,TEST
+315,41,Sliding window,Reconfigurare N=4 catre N=8,fereastra initiala,4,196608,262144,4.00000000,WARMUP,0,0x20,0,0x20,262144,PASS,,TEST
+316,41,Sliding window,Reconfigurare N=4 catre N=8,fereastra initiala,4,196608,327680,5.00000000,NORMAL,146543,0x02,146543,0x02,327680,PASS,,TEST
+317,41,Sliding window,Reconfigurare N=4 catre N=8,fereastra noua,8,196608,-262144,-4.00000000,WARMUP,0,0x20,0,0x20,-262144,PASS,,TEST
+318,41,Sliding window,Reconfigurare N=4 catre N=8,fereastra noua,8,196608,-196608,-3.00000000,WARMUP,0,0x20,0,0x20,-196608,PASS,,TEST
+319,41,Sliding window,Reconfigurare N=4 catre N=8,fereastra noua,8,196608,-131072,-2.00000000,WARMUP,0,0x20,0,0x20,-131072,PASS,,TEST
+320,41,Sliding window,Reconfigurare N=4 catre N=8,fereastra noua,8,196608,-65536,-1.00000000,WARMUP,0,0x20,0,0x20,-65536,PASS,,TEST
+321,41,Sliding window,Reconfigurare N=4 catre N=8,fereastra noua,8,196608,0,0.00000000,WARMUP,0,0x20,0,0x20,0,PASS,,TEST
+322,41,Sliding window,Reconfigurare N=4 catre N=8,fereastra noua,8,196608,65536,1.00000000,WARMUP,0,0x20,0,0x20,65536,PASS,,TEST
+323,41,Sliding window,Reconfigurare N=4 catre N=8,fereastra noua,8,196608,131072,2.00000000,WARMUP,0,0x20,0,0x20,131072,PASS,,TEST
+324,41,Sliding window,Reconfigurare N=4 catre N=8,fereastra noua,8,196608,196608,3.00000000,WARMUP,0,0x20,0,0x20,196608,PASS,,TEST
+325,41,Sliding window,Reconfigurare N=4 catre N=8,fereastra noua,8,196608,0,0.00000000,NORMAL,14301,0x02,14301,0x02,0,PASS,,TEST
+326,42-SETUP,SETUP,Reset logic prin schimbarea temporara a ferestrei,N=2,2,196608,0,0.00000000,WARMUP,0,0x20,0,0x20,0,PASS,,SETUP
+327,42,Sliding window,Reconfigurare N=8 catre N=2,fereastra initiala,8,196608,-262144,-4.00000000,WARMUP,0,0x20,0,0x20,-262144,PASS,,TEST
+328,42,Sliding window,Reconfigurare N=8 catre N=2,fereastra initiala,8,196608,-196608,-3.00000000,WARMUP,0,0x20,0,0x20,-196608,PASS,,TEST
+329,42,Sliding window,Reconfigurare N=8 catre N=2,fereastra initiala,8,196608,-131072,-2.00000000,WARMUP,0,0x20,0,0x20,-131072,PASS,,TEST
+330,42,Sliding window,Reconfigurare N=8 catre N=2,fereastra initiala,8,196608,-65536,-1.00000000,WARMUP,0,0x20,0,0x20,-65536,PASS,,TEST
+331,42,Sliding window,Reconfigurare N=8 catre N=2,fereastra initiala,8,196608,0,0.00000000,WARMUP,0,0x20,0,0x20,0,PASS,,TEST
+332,42,Sliding window,Reconfigurare N=8 catre N=2,fereastra initiala,8,196608,65536,1.00000000,WARMUP,0,0x20,0,0x20,65536,PASS,,TEST
+333,42,Sliding window,Reconfigurare N=8 catre N=2,fereastra initiala,8,196608,131072,2.00000000,WARMUP,0,0x20,0,0x20,131072,PASS,,TEST
+334,42,Sliding window,Reconfigurare N=8 catre N=2,fereastra initiala,8,196608,196608,3.00000000,WARMUP,0,0x20,0,0x20,196608,PASS,,TEST
+335,42,Sliding window,Reconfigurare N=8 catre N=2,fereastra initiala,8,196608,0,0.00000000,NORMAL,14301,0x02,14301,0x02,0,PASS,,TEST
+336,42,Sliding window,Reconfigurare N=8 catre N=2,fereastra redusa,2,196608,655360,10.00000000,WARMUP,0,0x20,0,0x20,655360,PASS,,TEST
+337,42,Sliding window,Reconfigurare N=8 catre N=2,fereastra redusa,2,196608,786432,12.00000000,WARMUP,0,0x20,0,0x20,786432,PASS,,TEST
+338,42,Sliding window,Reconfigurare N=8 catre N=2,fereastra redusa,2,196608,720896,11.00000000,NORMAL,0,0x02,0,0x02,720896,PASS,,TEST
+339,43,Sliding window,Reconfigurare N=4 catre N=3 dupa anomalie,fereastra initiala,4,196608,655360,10.00000000,WARMUP,0,0x20,0,0x20,655360,PASS,,TEST
+340,43,Sliding window,Reconfigurare N=4 catre N=3 dupa anomalie,fereastra initiala,4,196608,1310720,20.00000000,WARMUP,0,0x20,0,0x20,1310720,PASS,,TEST
+341,43,Sliding window,Reconfigurare N=4 catre N=3 dupa anomalie,fereastra initiala,4,196608,1966080,30.00000000,WARMUP,0,0x20,0,0x20,1966080,PASS,,TEST
+342,43,Sliding window,Reconfigurare N=4 catre N=3 dupa anomalie,fereastra initiala,4,196608,2621440,40.00000000,WARMUP,0,0x20,0,0x20,2621440,PASS,,TEST
+343,43,Sliding window,Reconfigurare N=4 catre N=3 dupa anomalie,fereastra initiala,4,196608,6553600,100.00000000,ANOMALIE,439629,0x03,439629,0x03,6553600,PASS,,TEST
+344,43,Sliding window,Reconfigurare N=4 catre N=3 dupa anomalie,fereastra noua,3,196608,65536,1.00000000,WARMUP,0,0x20,0,0x20,65536,PASS,,TEST
+345,43,Sliding window,Reconfigurare N=4 catre N=3 dupa anomalie,fereastra noua,3,196608,131072,2.00000000,WARMUP,0,0x20,0,0x20,131072,PASS,,TEST
+346,43,Sliding window,Reconfigurare N=4 catre N=3 dupa anomalie,fereastra noua,3,196608,196608,3.00000000,WARMUP,0,0x20,0,0x20,196608,PASS,,TEST
+347,43,Sliding window,Reconfigurare N=4 catre N=3 dupa anomalie,fereastra noua,3,196608,131072,2.00000000,NORMAL,0,0x02,0,0x02,131072,PASS,,TEST
+348,44,Sliding window,Fereastra constanta si aparitia unei valori diferite,faza_1,4,196608,458752,7.00000000,WARMUP,0,0x20,0,0x20,458752,PASS,,TEST
+349,44,Sliding window,Fereastra constanta si aparitia unei valori diferite,faza_1,4,196608,458752,7.00000000,WARMUP,0,0x20,0,0x20,458752,PASS,,TEST
+350,44,Sliding window,Fereastra constanta si aparitia unei valori diferite,faza_1,4,196608,458752,7.00000000,WARMUP,0,0x20,0,0x20,458752,PASS,,TEST
+351,44,Sliding window,Fereastra constanta si aparitia unei valori diferite,faza_1,4,196608,458752,7.00000000,WARMUP,0,0x20,0,0x20,458752,PASS,,TEST
+352,44,Sliding window,Fereastra constanta si aparitia unei valori diferite,faza_1,4,196608,458752,7.00000000,SIGMA_ZERO,0,0x04,0,0x04,458752,PASS,,TEST
+353,44,Sliding window,Fereastra constanta si aparitia unei valori diferite,faza_1,4,196608,458752,7.00000000,SIGMA_ZERO,0,0x04,0,0x04,458752,PASS,,TEST
+354,44,Sliding window,Fereastra constanta si aparitia unei valori diferite,faza_1,4,196608,458752,7.00000000,SIGMA_ZERO,0,0x04,0,0x04,458752,PASS,,TEST
+355,44,Sliding window,Fereastra constanta si aparitia unei valori diferite,faza_1,4,196608,524288,8.00000000,SIGMA_ZERO,0,0x05,0,0x05,524288,PASS,,TEST
+356,44,Sliding window,Fereastra constanta si aparitia unei valori diferite,faza_1,4,196608,458752,7.00000000,SIGMA_ZERO,0,0x04,0,0x04,458752,PASS,,TEST
+357,45,Sliding window,N=64 si mai multe rotiri ale bufferului,faza_1,64,196608,-2097152,-32.00000000,WARMUP,0,0x20,0,0x20,-2097152,PASS,,TEST
+358,45,Sliding window,N=64 si mai multe rotiri ale bufferului,faza_1,64,196608,-2031616,-31.00000000,WARMUP,0,0x20,0,0x20,-2031616,PASS,,TEST
+359,45,Sliding window,N=64 si mai multe rotiri ale bufferului,faza_1,64,196608,-1966080,-30.00000000,WARMUP,0,0x20,0,0x20,-1966080,PASS,,TEST
+360,45,Sliding window,N=64 si mai multe rotiri ale bufferului,faza_1,64,196608,-1900544,-29.00000000,WARMUP,0,0x20,0,0x20,-1900544,PASS,,TEST
+361,45,Sliding window,N=64 si mai multe rotiri ale bufferului,faza_1,64,196608,-1835008,-28.00000000,WARMUP,0,0x20,0,0x20,-1835008,PASS,,TEST
+362,45,Sliding window,N=64 si mai multe rotiri ale bufferului,faza_1,64,196608,-1769472,-27.00000000,WARMUP,0,0x20,0,0x20,-1769472,PASS,,TEST
+363,45,Sliding window,N=64 si mai multe rotiri ale bufferului,faza_1,64,196608,-1703936,-26.00000000,WARMUP,0,0x20,0,0x20,-1703936,PASS,,TEST
+364,45,Sliding window,N=64 si mai multe rotiri ale bufferului,faza_1,64,196608,-1638400,-25.00000000,WARMUP,0,0x20,0,0x20,-1638400,PASS,,TEST
+365,45,Sliding window,N=64 si mai multe rotiri ale bufferului,faza_1,64,196608,-1572864,-24.00000000,WARMUP,0,0x20,0,0x20,-1572864,PASS,,TEST
+366,45,Sliding window,N=64 si mai multe rotiri ale bufferului,faza_1,64,196608,-1507328,-23.00000000,WARMUP,0,0x20,0,0x20,-1507328,PASS,,TEST
+367,45,Sliding window,N=64 si mai multe rotiri ale bufferului,faza_1,64,196608,-1441792,-22.00000000,WARMUP,0,0x20,0,0x20,-1441792,PASS,,TEST
+368,45,Sliding window,N=64 si mai multe rotiri ale bufferului,faza_1,64,196608,-1376256,-21.00000000,WARMUP,0,0x20,0,0x20,-1376256,PASS,,TEST
+369,45,Sliding window,N=64 si mai multe rotiri ale bufferului,faza_1,64,196608,-1310720,-20.00000000,WARMUP,0,0x20,0,0x20,-1310720,PASS,,TEST
+370,45,Sliding window,N=64 si mai multe rotiri ale bufferului,faza_1,64,196608,-1245184,-19.00000000,WARMUP,0,0x20,0,0x20,-1245184,PASS,,TEST
+371,45,Sliding window,N=64 si mai multe rotiri ale bufferului,faza_1,64,196608,-1179648,-18.00000000,WARMUP,0,0x20,0,0x20,-1179648,PASS,,TEST
+372,45,Sliding window,N=64 si mai multe rotiri ale bufferului,faza_1,64,196608,-1114112,-17.00000000,WARMUP,0,0x20,0,0x20,-1114112,PASS,,TEST
+373,45,Sliding window,N=64 si mai multe rotiri ale bufferului,faza_1,64,196608,-1048576,-16.00000000,WARMUP,0,0x20,0,0x20,-1048576,PASS,,TEST
+374,45,Sliding window,N=64 si mai multe rotiri ale bufferului,faza_1,64,196608,-983040,-15.00000000,WARMUP,0,0x20,0,0x20,-983040,PASS,,TEST
+375,45,Sliding window,N=64 si mai multe rotiri ale bufferului,faza_1,64,196608,-917504,-14.00000000,WARMUP,0,0x20,0,0x20,-917504,PASS,,TEST
+376,45,Sliding window,N=64 si mai multe rotiri ale bufferului,faza_1,64,196608,-851968,-13.00000000,WARMUP,0,0x20,0,0x20,-851968,PASS,,TEST
+377,45,Sliding window,N=64 si mai multe rotiri ale bufferului,faza_1,64,196608,-786432,-12.00000000,WARMUP,0,0x20,0,0x20,-786432,PASS,,TEST
+378,45,Sliding window,N=64 si mai multe rotiri ale bufferului,faza_1,64,196608,-720896,-11.00000000,WARMUP,0,0x20,0,0x20,-720896,PASS,,TEST
+379,45,Sliding window,N=64 si mai multe rotiri ale bufferului,faza_1,64,196608,-655360,-10.00000000,WARMUP,0,0x20,0,0x20,-655360,PASS,,TEST
+380,45,Sliding window,N=64 si mai multe rotiri ale bufferului,faza_1,64,196608,-589824,-9.00000000,WARMUP,0,0x20,0,0x20,-589824,PASS,,TEST
+381,45,Sliding window,N=64 si mai multe rotiri ale bufferului,faza_1,64,196608,-524288,-8.00000000,WARMUP,0,0x20,0,0x20,-524288,PASS,,TEST
+382,45,Sliding window,N=64 si mai multe rotiri ale bufferului,faza_1,64,196608,-458752,-7.00000000,WARMUP,0,0x20,0,0x20,-458752,PASS,,TEST
+383,45,Sliding window,N=64 si mai multe rotiri ale bufferului,faza_1,64,196608,-393216,-6.00000000,WARMUP,0,0x20,0,0x20,-393216,PASS,,TEST
+384,45,Sliding window,N=64 si mai multe rotiri ale bufferului,faza_1,64,196608,-327680,-5.00000000,WARMUP,0,0x20,0,0x20,-327680,PASS,,TEST
+385,45,Sliding window,N=64 si mai multe rotiri ale bufferului,faza_1,64,196608,-262144,-4.00000000,WARMUP,0,0x20,0,0x20,-262144,PASS,,TEST
+386,45,Sliding window,N=64 si mai multe rotiri ale bufferului,faza_1,64,196608,-196608,-3.00000000,WARMUP,0,0x20,0,0x20,-196608,PASS,,TEST
+387,45,Sliding window,N=64 si mai multe rotiri ale bufferului,faza_1,64,196608,-131072,-2.00000000,WARMUP,0,0x20,0,0x20,-131072,PASS,,TEST
+388,45,Sliding window,N=64 si mai multe rotiri ale bufferului,faza_1,64,196608,-65536,-1.00000000,WARMUP,0,0x20,0,0x20,-65536,PASS,,TEST
+389,45,Sliding window,N=64 si mai multe rotiri ale bufferului,faza_1,64,196608,0,0.00000000,WARMUP,0,0x20,0,0x20,0,PASS,,TEST
+390,45,Sliding window,N=64 si mai multe rotiri ale bufferului,faza_1,64,196608,65536,1.00000000,WARMUP,0,0x20,0,0x20,65536,PASS,,TEST
+391,45,Sliding window,N=64 si mai multe rotiri ale bufferului,faza_1,64,196608,131072,2.00000000,WARMUP,0,0x20,0,0x20,131072,PASS,,TEST
+392,45,Sliding window,N=64 si mai multe rotiri ale bufferului,faza_1,64,196608,196608,3.00000000,WARMUP,0,0x20,0,0x20,196608,PASS,,TEST
+393,45,Sliding window,N=64 si mai multe rotiri ale bufferului,faza_1,64,196608,262144,4.00000000,WARMUP,0,0x20,0,0x20,262144,PASS,,TEST
+394,45,Sliding window,N=64 si mai multe rotiri ale bufferului,faza_1,64,196608,327680,5.00000000,WARMUP,0,0x20,0,0x20,327680,PASS,,TEST
+395,45,Sliding window,N=64 si mai multe rotiri ale bufferului,faza_1,64,196608,393216,6.00000000,WARMUP,0,0x20,0,0x20,393216,PASS,,TEST
+396,45,Sliding window,N=64 si mai multe rotiri ale bufferului,faza_1,64,196608,458752,7.00000000,WARMUP,0,0x20,0,0x20,458752,PASS,,TEST
+397,45,Sliding window,N=64 si mai multe rotiri ale bufferului,faza_1,64,196608,524288,8.00000000,WARMUP,0,0x20,0,0x20,524288,PASS,,TEST
+398,45,Sliding window,N=64 si mai multe rotiri ale bufferului,faza_1,64,196608,589824,9.00000000,WARMUP,0,0x20,0,0x20,589824,PASS,,TEST
+399,45,Sliding window,N=64 si mai multe rotiri ale bufferului,faza_1,64,196608,655360,10.00000000,WARMUP,0,0x20,0,0x20,655360,PASS,,TEST
+400,45,Sliding window,N=64 si mai multe rotiri ale bufferului,faza_1,64,196608,720896,11.00000000,WARMUP,0,0x20,0,0x20,720896,PASS,,TEST
+401,45,Sliding window,N=64 si mai multe rotiri ale bufferului,faza_1,64,196608,786432,12.00000000,WARMUP,0,0x20,0,0x20,786432,PASS,,TEST
+402,45,Sliding window,N=64 si mai multe rotiri ale bufferului,faza_1,64,196608,851968,13.00000000,WARMUP,0,0x20,0,0x20,851968,PASS,,TEST
+403,45,Sliding window,N=64 si mai multe rotiri ale bufferului,faza_1,64,196608,917504,14.00000000,WARMUP,0,0x20,0,0x20,917504,PASS,,TEST
+404,45,Sliding window,N=64 si mai multe rotiri ale bufferului,faza_1,64,196608,983040,15.00000000,WARMUP,0,0x20,0,0x20,983040,PASS,,TEST
+405,45,Sliding window,N=64 si mai multe rotiri ale bufferului,faza_1,64,196608,1048576,16.00000000,WARMUP,0,0x20,0,0x20,1048576,PASS,,TEST
+406,45,Sliding window,N=64 si mai multe rotiri ale bufferului,faza_1,64,196608,1114112,17.00000000,WARMUP,0,0x20,0,0x20,1114112,PASS,,TEST
+407,45,Sliding window,N=64 si mai multe rotiri ale bufferului,faza_1,64,196608,1179648,18.00000000,WARMUP,0,0x20,0,0x20,1179648,PASS,,TEST
+408,45,Sliding window,N=64 si mai multe rotiri ale bufferului,faza_1,64,196608,1245184,19.00000000,WARMUP,0,0x20,0,0x20,1245184,PASS,,TEST
+409,45,Sliding window,N=64 si mai multe rotiri ale bufferului,faza_1,64,196608,1310720,20.00000000,WARMUP,0,0x20,0,0x20,1310720,PASS,,TEST
+410,45,Sliding window,N=64 si mai multe rotiri ale bufferului,faza_1,64,196608,1376256,21.00000000,WARMUP,0,0x20,0,0x20,1376256,PASS,,TEST
+411,45,Sliding window,N=64 si mai multe rotiri ale bufferului,faza_1,64,196608,1441792,22.00000000,WARMUP,0,0x20,0,0x20,1441792,PASS,,TEST
+412,45,Sliding window,N=64 si mai multe rotiri ale bufferului,faza_1,64,196608,1507328,23.00000000,WARMUP,0,0x20,0,0x20,1507328,PASS,,TEST
+413,45,Sliding window,N=64 si mai multe rotiri ale bufferului,faza_1,64,196608,1572864,24.00000000,WARMUP,0,0x20,0,0x20,1572864,PASS,,TEST
+414,45,Sliding window,N=64 si mai multe rotiri ale bufferului,faza_1,64,196608,1638400,25.00000000,WARMUP,0,0x20,0,0x20,1638400,PASS,,TEST
+415,45,Sliding window,N=64 si mai multe rotiri ale bufferului,faza_1,64,196608,1703936,26.00000000,WARMUP,0,0x20,0,0x20,1703936,PASS,,TEST
+416,45,Sliding window,N=64 si mai multe rotiri ale bufferului,faza_1,64,196608,1769472,27.00000000,WARMUP,0,0x20,0,0x20,1769472,PASS,,TEST
+417,45,Sliding window,N=64 si mai multe rotiri ale bufferului,faza_1,64,196608,1835008,28.00000000,WARMUP,0,0x20,0,0x20,1835008,PASS,,TEST
+418,45,Sliding window,N=64 si mai multe rotiri ale bufferului,faza_1,64,196608,1900544,29.00000000,WARMUP,0,0x20,0,0x20,1900544,PASS,,TEST
+419,45,Sliding window,N=64 si mai multe rotiri ale bufferului,faza_1,64,196608,1966080,30.00000000,WARMUP,0,0x20,0,0x20,1966080,PASS,,TEST
+420,45,Sliding window,N=64 si mai multe rotiri ale bufferului,faza_1,64,196608,2031616,31.00000000,WARMUP,0,0x20,0,0x20,2031616,PASS,,TEST
+421,45,Sliding window,N=64 si mai multe rotiri ale bufferului,faza_1,64,196608,2097152,32.00000000,NORMAL,115299,0x02,115299,0x02,2097152,PASS,,TEST
+422,45,Sliding window,N=64 si mai multe rotiri ale bufferului,faza_1,64,196608,2162688,33.00000000,NORMAL,115299,0x02,115299,0x02,2162688,PASS,,TEST
+423,45,Sliding window,N=64 si mai multe rotiri ale bufferului,faza_1,64,196608,2228224,34.00000000,NORMAL,115299,0x02,115299,0x02,2228224,PASS,,TEST
+424,45,Sliding window,N=64 si mai multe rotiri ale bufferului,faza_1,64,196608,2293760,35.00000000,NORMAL,115299,0x02,115299,0x02,2293760,PASS,,TEST
+425,45,Sliding window,N=64 si mai multe rotiri ale bufferului,faza_1,64,196608,2359296,36.00000000,NORMAL,115299,0x02,115299,0x02,2359296,PASS,,TEST
+426,45,Sliding window,N=64 si mai multe rotiri ale bufferului,faza_1,64,196608,2424832,37.00000000,NORMAL,115299,0x02,115299,0x02,2424832,PASS,,TEST
+427,45,Sliding window,N=64 si mai multe rotiri ale bufferului,faza_1,64,196608,2490368,38.00000000,NORMAL,115299,0x02,115299,0x02,2490368,PASS,,TEST
+428,45,Sliding window,N=64 si mai multe rotiri ale bufferului,faza_1,64,196608,2555904,39.00000000,NORMAL,115299,0x02,115299,0x02,2555904,PASS,,TEST
+429,45,Sliding window,N=64 si mai multe rotiri ale bufferului,faza_1,64,196608,2621440,40.00000000,NORMAL,115299,0x02,115299,0x02,2621440,PASS,,TEST
+430,45,Sliding window,N=64 si mai multe rotiri ale bufferului,faza_1,64,196608,2686976,41.00000000,NORMAL,115299,0x02,115299,0x02,2686976,PASS,,TEST
+431,45,Sliding window,N=64 si mai multe rotiri ale bufferului,faza_1,64,196608,2752512,42.00000000,NORMAL,115299,0x02,115299,0x02,2752512,PASS,,TEST
+432,45,Sliding window,N=64 si mai multe rotiri ale bufferului,faza_1,64,196608,2818048,43.00000000,NORMAL,115299,0x02,115299,0x02,2818048,PASS,,TEST
+433,45,Sliding window,N=64 si mai multe rotiri ale bufferului,faza_1,64,196608,2883584,44.00000000,NORMAL,115299,0x02,115299,0x02,2883584,PASS,,TEST
+434,45,Sliding window,N=64 si mai multe rotiri ale bufferului,faza_1,64,196608,2949120,45.00000000,NORMAL,115299,0x02,115299,0x02,2949120,PASS,,TEST
+435,45,Sliding window,N=64 si mai multe rotiri ale bufferului,faza_1,64,196608,3014656,46.00000000,NORMAL,115299,0x02,115299,0x02,3014656,PASS,,TEST
+436,45,Sliding window,N=64 si mai multe rotiri ale bufferului,faza_1,64,196608,3080192,47.00000000,NORMAL,115299,0x02,115299,0x02,3080192,PASS,,TEST
+437,45,Sliding window,N=64 si mai multe rotiri ale bufferului,faza_1,64,196608,65536000,1000.00000000,ANOMALIE,3492685,0x03,3492685,0x03,65536000,PASS,,TEST
+438,RND-100,Random,Secventa pseudo-aleatorie seed=20261112,warmup,16,163840,-303349,-4.62873840,WARMUP,0,0x20,0,0x20,-303349,PASS,,TEST
+439,RND-100,Random,Secventa pseudo-aleatorie seed=20261112,warmup,16,163840,5538,0.08450317,WARMUP,0,0x20,0,0x20,5538,PASS,,TEST
+440,RND-100,Random,Secventa pseudo-aleatorie seed=20261112,warmup,16,163840,-123203,-1.87992859,WARMUP,0,0x20,0,0x20,-123203,PASS,,TEST
+441,RND-100,Random,Secventa pseudo-aleatorie seed=20261112,warmup,16,163840,245680,3.74877930,WARMUP,0,0x20,0,0x20,245680,PASS,,TEST
+442,RND-100,Random,Secventa pseudo-aleatorie seed=20261112,warmup,16,163840,-262337,-4.00294495,WARMUP,0,0x20,0,0x20,-262337,PASS,,TEST
+443,RND-100,Random,Secventa pseudo-aleatorie seed=20261112,warmup,16,163840,109111,1.66490173,WARMUP,0,0x20,0,0x20,109111,PASS,,TEST
+444,RND-100,Random,Secventa pseudo-aleatorie seed=20261112,warmup,16,163840,-402828,-6.14666748,WARMUP,0,0x20,0,0x20,-402828,PASS,,TEST
+445,RND-100,Random,Secventa pseudo-aleatorie seed=20261112,warmup,16,163840,272983,4.16539001,WARMUP,0,0x20,0,0x20,272983,PASS,,TEST
+446,RND-100,Random,Secventa pseudo-aleatorie seed=20261112,warmup,16,163840,-67771,-1.03410339,WARMUP,0,0x20,0,0x20,-67771,PASS,,TEST
+447,RND-100,Random,Secventa pseudo-aleatorie seed=20261112,warmup,16,163840,-339842,-5.18557739,WARMUP,0,0x20,0,0x20,-339842,PASS,,TEST
+448,RND-100,Random,Secventa pseudo-aleatorie seed=20261112,warmup,16,163840,-26969,-0.41151428,WARMUP,0,0x20,0,0x20,-26969,PASS,,TEST
+449,RND-100,Random,Secventa pseudo-aleatorie seed=20261112,warmup,16,163840,-306691,-4.67973328,WARMUP,0,0x20,0,0x20,-306691,PASS,,TEST
+450,RND-100,Random,Secventa pseudo-aleatorie seed=20261112,warmup,16,163840,-281580,-4.29656982,WARMUP,0,0x20,0,0x20,-281580,PASS,,TEST
+451,RND-100,Random,Secventa pseudo-aleatorie seed=20261112,warmup,16,163840,-72411,-1.10490417,WARMUP,0,0x20,0,0x20,-72411,PASS,,TEST
+452,RND-100,Random,Secventa pseudo-aleatorie seed=20261112,warmup,16,163840,-497712,-7.59448242,WARMUP,0,0x20,0,0x20,-497712,PASS,,TEST
+453,RND-100,Random,Secventa pseudo-aleatorie seed=20261112,warmup,16,163840,-204981,-3.12776184,WARMUP,0,0x20,0,0x20,-204981,PASS,,TEST
+454,RND-100,Random,Secventa pseudo-aleatorie seed=20261112,random_001,16,163840,-428219,-6.53410339,NORMAL,-86586,0x02,-86586,0x02,-428219,PASS,,TEST
+455,RND-100,Random,Secventa pseudo-aleatorie seed=20261112,random_002,16,163840,196897,3.00440979,NORMAL,100624,0x02,100624,0x02,196897,PASS,,TEST
+456,RND-100,Random,Secventa pseudo-aleatorie seed=20261112,random_003,16,163840,379258,5.78701782,NORMAL,142253,0x02,142253,0x02,379258,PASS,,TEST
+457,RND-100,Random,Secventa pseudo-aleatorie seed=20261112,random_004,16,163840,178672,2.72631836,NORMAL,69305,0x02,69305,0x02,178672,PASS,,TEST
+458,RND-100,Random,Secventa pseudo-aleatorie seed=20261112,random_005,16,163840,-166454,-2.53988647,NORMAL,-14119,0x02,-14119,0x02,-166454,PASS,,TEST
+459,RND-100,Random,Secventa pseudo-aleatorie seed=20261112,random_006,16,163840,355986,5.43191528,NORMAL,115330,0x02,115330,0x02,355986,PASS,,TEST
+460,RND-100,Random,Secventa pseudo-aleatorie seed=20261112,random_007,16,163840,461936,7.04858398,NORMAL,128805,0x02,128805,0x02,461936,PASS,,TEST
+461,RND-100,Random,Secventa pseudo-aleatorie seed=20261112,random_008,16,163840,-507031,-7.73667908,NORMAL,-104364,0x02,-104364,0x02,-507031,PASS,,TEST
+462,RND-100,Random,Secventa pseudo-aleatorie seed=20261112,random_009,16,163840,128574,1.96188354,NORMAL,45241,0x02,45241,0x02,128574,PASS,,TEST
+463,RND-100,Random,Secventa pseudo-aleatorie seed=20261112,random_010,16,163840,-181173,-2.76448059,NORMAL,-23315,0x02,-23315,0x02,-181173,PASS,,TEST
+464,RND-100,Random,Secventa pseudo-aleatorie seed=20261112,random_011,16,163840,365808,5.58178711,NORMAL,91846,0x02,91846,0x02,365808,PASS,,TEST
+465,RND-100,Random,Secventa pseudo-aleatorie seed=20261112,random_012,16,163840,-91417,-1.39491272,NORMAL,-11258,0x02,-11258,0x02,-91417,PASS,,TEST
+466,RND-100,Random,Secventa pseudo-aleatorie seed=20261112,random_013,16,163840,-214172,-3.26800537,NORMAL,-39919,0x02,-39919,0x02,-214172,PASS,,TEST
+467,RND-100,Random,Secventa pseudo-aleatorie seed=20261112,random_014,16,163840,-467130,-7.12783813,NORMAL,-94468,0x02,-94468,0x02,-467130,PASS,,TEST
+468,RND-100,Random,Secventa pseudo-aleatorie seed=20261112,random_015,16,163840,260876,3.98065186,NORMAL,60458,0x02,60458,0x02,260876,PASS,,TEST
+469,RND-100,Random,Secventa pseudo-aleatorie seed=20261112,random_016,16,163840,135692,2.07049561,NORMAL,27348,0x02,27348,0x02,135692,PASS,,TEST
+470,RND-100,Random,Secventa pseudo-aleatorie seed=20261112,random_017,16,163840,165405,2.52388000,NORMAL,29414,0x02,29414,0x02,165405,PASS,,TEST
+471,RND-100,Random,Secventa pseudo-aleatorie seed=20261112,random_018,16,163840,-344988,-5.26409912,NORMAL,-92093,0x02,-92093,0x02,-344988,PASS,,TEST
+472,RND-100,Random,Secventa pseudo-aleatorie seed=20261112,random_019,16,163840,-453601,-6.92140198,NORMAL,-104080,0x02,-104080,0x02,-453601,PASS,,TEST
+473,RND-100,Random,Secventa pseudo-aleatorie seed=20261112,random_020,16,163840,166936,2.54724121,NORMAL,40157,0x02,40157,0x02,166936,PASS,,TEST
+474,RND-100,Random,Secventa pseudo-aleatorie seed=20261112,random_021,16,163840,62584,0.95495605,NORMAL,18313,0x02,18313,0x02,62584,PASS,,TEST
+475,RND-100,Random,Secventa pseudo-aleatorie seed=20261112,random_022,16,163840,296905,4.53041077,NORMAL,65163,0x02,65163,0x02,296905,PASS,,TEST
+476,RND-100,Random,Secventa pseudo-aleatorie seed=20261112,random_023,16,163840,-171238,-2.61288452,NORMAL,-33986,0x02,-33986,0x02,-171238,PASS,,TEST
+477,RND-100,Random,Secventa pseudo-aleatorie seed=20261112,random_024,16,163840,-90261,-1.37727356,NORMAL,-8718,0x02,-8718,0x02,-90261,PASS,,TEST
+478,RND-100,Random,Secventa pseudo-aleatorie seed=20261112,random_025,16,163840,-283173,-4.32087708,NORMAL,-65864,0x02,-65864,0x02,-283173,PASS,,TEST
+479,RND-100,Random,Secventa pseudo-aleatorie seed=20261112,random_026,16,163840,-293631,-4.48045349,NORMAL,-61038,0x02,-61038,0x02,-293631,PASS,,TEST
+480,RND-100,Random,Secventa pseudo-aleatorie seed=20261112,random_027,16,163840,416550,6.35604858,NORMAL,118414,0x02,118414,0x02,416550,PASS,,TEST
+481,RND-100,Random,Secventa pseudo-aleatorie seed=20261112,random_028,16,163840,-388887,-5.93394470,NORMAL,-80990,0x02,-80990,0x02,-388887,PASS,,TEST
+482,RND-100,Random,Secventa pseudo-aleatorie seed=20261112,random_029,16,163840,429631,6.55564880,NORMAL,117836,0x02,117836,0x02,429631,PASS,,TEST
+483,RND-100,Random,Secventa pseudo-aleatorie seed=20261112,random_030,16,163840,-393657,-6.00672913,NORMAL,-77557,0x02,-77557,0x02,-393657,PASS,,TEST
+484,RND-100,Random,Secventa pseudo-aleatorie seed=20261112,random_031,16,163840,38914,0.59378052,NORMAL,15268,0x02,15268,0x02,38914,PASS,,TEST
+485,RND-100,Random,Secventa pseudo-aleatorie seed=20261112,random_032,16,163840,110108,1.68011475,NORMAL,35082,0x02,35082,0x02,110108,PASS,,TEST
+486,RND-100,Random,Secventa pseudo-aleatorie seed=20261112,random_033,16,163840,-43081,-0.65736389,NORMAL,613,0x02,613,0x02,-43081,PASS,,TEST
+487,RND-100,Random,Secventa pseudo-aleatorie seed=20261112,random_034,16,163840,420635,6.41838074,NORMAL,111391,0x02,111391,0x02,420635,PASS,,TEST
+488,RND-100,Random,Secventa pseudo-aleatorie seed=20261112,random_035,16,163840,-480108,-7.32586670,NORMAL,-104528,0x02,-104528,0x02,-480108,PASS,,TEST
+489,RND-100,Random,Secventa pseudo-aleatorie seed=20261112,random_036,16,163840,203987,3.11259460,NORMAL,47841,0x02,47841,0x02,203987,PASS,,TEST
+490,RND-100,Random,Secventa pseudo-aleatorie seed=20261112,random_037,16,163840,-374383,-5.71263123,NORMAL,-80008,0x02,-80008,0x02,-374383,PASS,,TEST
+491,RND-100,Random,Secventa pseudo-aleatorie seed=20261112,random_038,16,163840,310217,4.73353577,NORMAL,73511,0x02,73511,0x02,310217,PASS,,TEST
+492,RND-100,Random,Secventa pseudo-aleatorie seed=20261112,random_039,16,163840,157179,2.39836121,NORMAL,40870,0x02,40870,0x02,157179,PASS,,TEST
+493,RND-100,Random,Secventa pseudo-aleatorie seed=20261112,random_040,16,163840,63240,0.96496582,NORMAL,16680,0x02,16680,0x02,63240,PASS,,TEST
+494,RND-100,Random,Secventa pseudo-aleatorie seed=20261112,random_041,16,163840,-82828,-1.26385498,NORMAL,-15990,0x02,-15990,0x02,-82828,PASS,,TEST
+495,RND-100,Random,Secventa pseudo-aleatorie seed=20261112,random_042,16,163840,-32048,-0.48901367,NORMAL,-8153,0x02,-8153,0x02,-32048,PASS,,TEST
+496,RND-100,Random,Secventa pseudo-aleatorie seed=20261112,random_043,16,163840,-277277,-4.23091125,NORMAL,-66498,0x02,-66498,0x02,-277277,PASS,,TEST
+497,RND-100,Random,Secventa pseudo-aleatorie seed=20261112,random_044,16,163840,186799,2.85032654,NORMAL,47845,0x02,47845,0x02,186799,PASS,,TEST
+498,RND-100,Random,Secventa pseudo-aleatorie seed=20261112,random_045,16,163840,-24444,-0.37298584,NORMAL,-9458,0x02,-9458,0x02,-24444,PASS,,TEST
+499,RND-100,Random,Secventa pseudo-aleatorie seed=20261112,random_046,16,163840,-343105,-5.23536682,NORMAL,-86310,0x02,-86310,0x02,-343105,PASS,,TEST
+500,RND-100,Random,Secventa pseudo-aleatorie seed=20261112,random_047,16,163840,30678,0.46810913,NORMAL,10951,0x02,10951,0x02,30678,PASS,,TEST
+501,RND-100,Random,Secventa pseudo-aleatorie seed=20261112,random_048,16,163840,221322,3.37710571,NORMAL,61964,0x02,61964,0x02,221322,PASS,,TEST
+502,RND-100,Random,Secventa pseudo-aleatorie seed=20261112,random_049,16,163840,-442771,-6.75614929,NORMAL,-114826,0x02,-114826,0x02,-442771,PASS,,TEST
+503,RND-100,Random,Secventa pseudo-aleatorie seed=20261112,random_050,16,163840,182529,2.78517151,NORMAL,50927,0x02,50927,0x02,182529,PASS,,TEST
+504,RND-100,Random,Secventa pseudo-aleatorie seed=20261112,random_051,16,163840,378693,5.77839661,NORMAL,109462,0x02,109462,0x02,378693,PASS,,TEST
+505,RND-100,Random,Secventa pseudo-aleatorie seed=20261112,random_052,16,163840,-263526,-4.02108765,NORMAL,-72925,0x02,-72925,0x02,-263526,PASS,,TEST
+506,RND-100,Random,Secventa pseudo-aleatorie seed=20261112,random_053,16,163840,269981,4.11958313,NORMAL,76258,0x02,76258,0x02,269981,PASS,,TEST
+507,RND-100,Random,Secventa pseudo-aleatorie seed=20261112,random_054,16,163840,-51129,-0.78016663,NORMAL,-19681,0x02,-19681,0x02,-51129,PASS,,TEST
+508,RND-100,Random,Secventa pseudo-aleatorie seed=20261112,random_055,16,163840,-374277,-5.71101379,NORMAL,-106941,0x02,-106941,0x02,-374277,PASS,,TEST
+509,RND-100,Random,Secventa pseudo-aleatorie seed=20261112,random_056,16,163840,-490199,-7.47984314,NORMAL,-123754,0x02,-123754,0x02,-490199,PASS,,TEST
+510,RND-100,Random,Secventa pseudo-aleatorie seed=20261112,random_057,16,163840,-288804,-4.40679932,NORMAL,-54604,0x02,-54604,0x02,-288804,PASS,,TEST
+511,RND-100,Random,Secventa pseudo-aleatorie seed=20261112,random_058,16,163840,397065,6.05873108,NORMAL,116984,0x02,116984,0x02,397065,PASS,,TEST
+512,RND-100,Random,Secventa pseudo-aleatorie seed=20261112,random_059,16,163840,479245,7.31269836,NORMAL,119774,0x02,119774,0x02,479245,PASS,,TEST
+513,RND-100,Random,Secventa pseudo-aleatorie seed=20261112,random_060,16,163840,28003,0.42729187,NORMAL,7580,0x02,7580,0x02,28003,PASS,,TEST
+514,RND-100,Random,Secventa pseudo-aleatorie seed=20261112,random_061,16,163840,362651,5.53361511,NORMAL,80638,0x02,80638,0x02,362651,PASS,,TEST
+515,RND-100,Random,Secventa pseudo-aleatorie seed=20261112,random_062,16,163840,411334,6.27645874,NORMAL,82262,0x02,82262,0x02,411334,PASS,,TEST
+516,RND-100,Random,Secventa pseudo-aleatorie seed=20261112,random_063,16,163840,58751,0.89646912,NORMAL,1128,0x02,1128,0x02,58751,PASS,,TEST
+517,RND-100,Random,Secventa pseudo-aleatorie seed=20261112,random_064,16,163840,338400,5.16357422,NORMAL,57425,0x02,57425,0x02,338400,PASS,,TEST
+518,RND-100,Random,Secventa pseudo-aleatorie seed=20261112,random_065,16,163840,-83201,-1.26954651,NORMAL,-29020,0x02,-29020,0x02,-83201,PASS,,TEST
+519,RND-100,Random,Secventa pseudo-aleatorie seed=20261112,random_066,16,163840,76153,1.16200256,NORMAL,-1844,0x02,-1844,0x02,76153,PASS,,TEST
+520,RND-100,Random,Secventa pseudo-aleatorie seed=20261112,random_067,16,163840,-164712,-2.51330566,NORMAL,-52420,0x02,-52420,0x02,-164712,PASS,,TEST
+521,RND-100,Random,Secventa pseudo-aleatorie seed=20261112,random_068,16,163840,157028,2.39605713,NORMAL,24802,0x02,24802,0x02,157028,PASS,,TEST
+522,RND-100,Random,Secventa pseudo-aleatorie seed=20261112,random_069,16,163840,-52023,-0.79380798,NORMAL,-27813,0x02,-27813,0x02,-52023,PASS,,TEST
+523,RND-100,Random,Secventa pseudo-aleatorie seed=20261112,random_070,16,163840,-474946,-7.24710083,NORMAL,-120757,0x02,-120757,0x02,-474946,PASS,,TEST
+524,RND-100,Random,Secventa pseudo-aleatorie seed=20261112,random_071,16,163840,154321,2.35475159,NORMAL,27447,0x02,27447,0x02,154321,PASS,,TEST
+525,RND-100,Random,Secventa pseudo-aleatorie seed=20261112,random_072,16,163840,363705,5.54969788,NORMAL,68101,0x02,68101,0x02,363705,PASS,,TEST
+526,RND-100,Random,Secventa pseudo-aleatorie seed=20261112,random_073,16,163840,-20122,-0.30703735,NORMAL,-31927,0x02,-31927,0x02,-20122,PASS,,TEST
+527,RND-100,Random,Secventa pseudo-aleatorie seed=20261112,random_074,16,163840,189310,2.88864136,NORMAL,16354,0x02,16354,0x02,189310,PASS,,TEST
+528,RND-100,Random,Secventa pseudo-aleatorie seed=20261112,random_075,16,163840,-503960,-7.68981934,ANOMALIE,-168313,0x03,-168313,0x03,-503960,PASS,,TEST
+529,RND-100,Random,Secventa pseudo-aleatorie seed=20261112,random_076,16,163840,-299908,-4.57623291,NORMAL,-112735,0x02,-112735,0x02,-299908,PASS,,TEST
+530,RND-100,Random,Secventa pseudo-aleatorie seed=20261112,random_077,16,163840,-248596,-3.79327393,NORMAL,-85497,0x02,-85497,0x02,-248596,PASS,,TEST
+531,RND-100,Random,Secventa pseudo-aleatorie seed=20261112,random_078,16,163840,-222118,-3.38925171,NORMAL,-70162,0x02,-70162,0x02,-222118,PASS,,TEST
+532,RND-100,Random,Secventa pseudo-aleatorie seed=20261112,random_079,16,163840,-149153,-2.27589417,NORMAL,-42724,0x02,-42724,0x02,-149153,PASS,,TEST
+533,RND-100,Random,Secventa pseudo-aleatorie seed=20261112,random_080,16,163840,506020,7.72125244,NORMAL,153540,0x02,153540,0x02,506020,PASS,,TEST
+534,RND-100,Random,Secventa pseudo-aleatorie seed=20261112,random_081,16,163840,24619,0.37565613,NORMAL,5105,0x02,5105,0x02,24619,PASS,,TEST
+535,RND-100,Random,Secventa pseudo-aleatorie seed=20261112,random_082,16,163840,-188056,-2.86950684,NORMAL,-46208,0x02,-46208,0x02,-188056,PASS,,TEST
+536,RND-100,Random,Secventa pseudo-aleatorie seed=20261112,random_083,16,163840,453236,6.91583252,NORMAL,125403,0x02,125403,0x02,453236,PASS,,TEST
+537,RND-100,Random,Secventa pseudo-aleatorie seed=20261112,random_084,16,163840,75175,1.14707947,NORMAL,17610,0x02,17610,0x02,75175,PASS,,TEST
+538,RND-100,Random,Secventa pseudo-aleatorie seed=20261112,random_085,16,163840,423628,6.46405029,NORMAL,98717,0x02,98717,0x02,423628,PASS,,TEST
+539,RND-100,Random,Secventa pseudo-aleatorie seed=20261112,random_086,16,163840,-23618,-0.36038208,NORMAL,-13077,0x02,-13077,0x02,-23618,PASS,,TEST
+540,RND-100,Random,Secventa pseudo-aleatorie seed=20261112,random_087,16,163840,28435,0.43388367,NORMAL,-1558,0x02,-1558,0x02,28435,PASS,,TEST
+541,RND-100,Random,Secventa pseudo-aleatorie seed=20261112,random_088,16,163840,230630,3.51913452,NORMAL,42378,0x02,42378,0x02,230630,PASS,,TEST
+542,RND-100,Random,Secventa pseudo-aleatorie seed=20261112,random_089,16,163840,-356097,-5.43360901,NORMAL,-109521,0x02,-109521,0x02,-356097,PASS,,TEST
+543,RND-100,Random,Secventa pseudo-aleatorie seed=20261112,random_090,16,163840,105910,1.61605835,NORMAL,19746,0x02,19746,0x02,105910,PASS,,TEST
+544,RND-100,Random,Secventa pseudo-aleatorie seed=20261112,random_091,16,163840,184096,2.80908203,NORMAL,37169,0x02,37169,0x02,184096,PASS,,TEST
+545,RND-100,Random,Secventa pseudo-aleatorie seed=20261112,random_092,16,163840,-12374,-0.18881226,NORMAL,-11523,0x02,-11523,0x02,-12374,PASS,,TEST
+546,RND-100,Random,Secventa pseudo-aleatorie seed=20261112,random_093,16,163840,-135243,-2.06364441,NORMAL,-49098,0x02,-49098,0x02,-135243,PASS,,TEST
+547,RND-100,Random,Secventa pseudo-aleatorie seed=20261112,random_094,16,163840,-44797,-0.68354797,NORMAL,-28037,0x02,-28037,0x02,-44797,PASS,,TEST
+548,RND-100,Random,Secventa pseudo-aleatorie seed=20261112,random_095,16,163840,244051,3.72392273,NORMAL,48789,0x02,48789,0x02,244051,PASS,,TEST
+549,RND-100,Random,Secventa pseudo-aleatorie seed=20261112,random_096,16,163840,-78495,-1.19773865,NORMAL,-49387,0x02,-49387,0x02,-78495,PASS,,TEST
+550,RND-100,Random,Secventa pseudo-aleatorie seed=20261112,random_097,16,163840,281634,4.29739380,NORMAL,70772,0x02,70772,0x02,281634,PASS,,TEST
+551,RND-100,Random,Secventa pseudo-aleatorie seed=20261112,random_098,16,163840,497260,7.58758545,NORMAL,129817,0x02,129817,0x02,497260,PASS,,TEST
+552,RND-100,Random,Secventa pseudo-aleatorie seed=20261112,random_099,16,163840,-203550,-3.10592651,NORMAL,-93372,0x02,-93372,0x02,-203550,PASS,,TEST
+553,RND-100,Random,Secventa pseudo-aleatorie seed=20261112,random_100,16,163840,453885,6.92573547,NORMAL,112640,0x02,112640,0x02,453885,PASS,,TEST

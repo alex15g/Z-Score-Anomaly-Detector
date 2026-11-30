@@ -1,0 +1,50 @@
+# Vivado generated output
+.Xil/
+*.cache/
+*.hw/
+*.ip_user_files/
+*.runs/
+*.sim/
+*.jou
+*.log
+*.str
+*.wdb
+*.vcd
+*.dcp
+*.bit
+*.bin
+*.ltx
+*.rpt
+*.pb
+*.backup.*
+*.tmp
+
+# Python bytecode and virtual environments
+__pycache__/
+*.py[cod]
+*$py.class
+.venv/
+venv/
+env/
+ENV/
+
+# Python tooling caches and build output
+.pytest_cache/
+.mypy_cache/
+.ruff_cache/
+.hypothesis/
+.tox/
+.nox/
+build/
+dist/
+*.egg-info/
+
+# Editors and operating systems
+.vscode/
+.idea/
+.DS_Store
+Thumbs.db
+Desktop.ini
+
+# This checkpoint is explicitly referenced by the supplied XPR.
+!vivado/Z-Score.srcs/utils_1/imports/synth_1/shift_and_add_mult_32bit.dcp

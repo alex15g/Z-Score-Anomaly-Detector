@@ -1,0 +1,68 @@
+RAPORT TESTARE HARDWARE - Z-SCORE ANOMALY DETECTOR
+Data: 2026-11-16T10:58:49
+Mod: FPGA_UART
+Scenarii directionate: 45
+Scenarii PASS: 45
+Scenarii FAIL: 0
+Esantioane comparate PASS: 553
+Esantioane comparate FAIL: 0
+Seed aleator: 20261112
+Esantioane aleatorii solicitate: 100
+
+REZULTATE PE CATEGORII:
+  Basic: 10 PASS, 0 FAIL din 10 scenarii
+  Configuration: 8 PASS, 0 FAIL din 8 scenarii
+  Numeric: 10 PASS, 0 FAIL din 10 scenarii
+  Sliding window: 10 PASS, 0 FAIL din 10 scenarii
+  Threshold: 7 PASS, 0 FAIL din 7 scenarii
+  Random: PASS - 100 probe esantioane, 0 esecuri
+
+DETALII SCENARII:
+  01 | Basic | Warm-up si primul scor valid | PASS | probe=5 | fail=0
+  02 | Basic | Esantion normal | PASS | probe=5 | fail=0
+  03 | Basic | Anomalie pozitiva | PASS | probe=5 | fail=0
+  04 | Basic | Anomalie negativa | PASS | probe=5 | fail=0
+  05 | Basic | Mai multe actualizari normale | PASS | probe=7 | fail=0
+  06 | Basic | Anomalia pozitiva este exclusa din statistici | PASS | probe=6 | fail=0
+  07 | Basic | Anomalii pozitive consecutive | PASS | probe=7 | fail=0
+  08 | Basic | Anomalii negative consecutive | PASS | probe=7 | fail=0
+  09 | Basic | Fereastra cu valori negative | PASS | probe=5 | fail=0
+  10 | Basic | Revenire dupa un varf anomal | PASS | probe=7 | fail=0
+  11 | Configuration | Fereastra minima N=2 | PASS | probe=4 | fail=0
+  12 | Configuration | Fereastra N=8 | PASS | probe=9 | fail=0
+  13 | Configuration | Fereastra N=16 | PASS | probe=17 | fail=0
+  14 | Configuration | Fereastra maxima N=64 | PASS | probe=66 | fail=0
+  15 | Configuration | Configuratie invalida N=0 | PASS | probe=1 | fail=0
+  16 | Configuration | Configuratie invalida N=1 | PASS | probe=1 | fail=0
+  17 | Configuration | Configuratie invalida N=65 | PASS | probe=1 | fail=0
+  18 | Configuration | Prag negativ - configuratie invalida | PASS | probe=1 | fail=0
+  19 | Threshold | Prag T=0 | PASS | probe=5 | fail=0
+  20 | Threshold | Prag T=1 | PASS | probe=5 | fail=0
+  21 | Threshold | Prag T=2 | PASS | probe=5 | fail=0
+  22 | Threshold | Prag T=3 | PASS | probe=5 | fail=0
+  23 | Threshold | Prag fractionar T=0.5 | PASS | probe=5 | fail=0
+  24 | Threshold | Prag fractionar T=1.25 | PASS | probe=3 | fail=0
+  25 | Threshold | Egalitate exacta |Z|=T | PASS | probe=3 | fail=0
+  26 | Numeric | Valori negative fractionare | PASS | probe=5 | fail=0
+  27 | Numeric | Valori pozitive fractionare | PASS | probe=5 | fail=0
+  28 | Numeric | Rezolutie de un LSB | PASS | probe=5 | fail=0
+  29 | Numeric | Valori foarte apropiate de zero | PASS | probe=5 | fail=0
+  30 | Numeric | Esantioane cu semne mixte | PASS | probe=5 | fail=0
+  31 | Numeric | Aproape de limita pozitiva Q15.16 | PASS | probe=5 | fail=0
+  32 | Numeric | Aproape de limita negativa Q15.16 | PASS | probe=5 | fail=0
+  33 | Numeric | Overflow la diferenta x-minus-media | PASS | probe=5 | fail=0
+  34 | Numeric | Deviatie standard zero | PASS | probe=6 | fail=0
+  35 | Numeric | Trunchiere fixed-point pe valori fractionare | PASS | probe=5 | fail=0
+  36 | Sliding window | Eliminarea succesiva a celui mai vechi esantion | PASS | probe=8 | fail=0
+  37 | Sliding window | Efectul eliminarii valorilor vechi asupra mediei | PASS | probe=8 | fail=0
+  38 | Sliding window | Anomalia nu intra in fereastra glisanta | PASS | probe=7 | fail=0
+  39 | Sliding window | Pointer circular dupa anomalii consecutive | PASS | probe=11 | fail=0
+  40 | Sliding window | Schimbarea pragului fara resetarea statisticilor | PASS | probe=7 | fail=0
+  41 | Sliding window | Reconfigurare N=4 catre N=8 | PASS | probe=14 | fail=0
+  42 | Sliding window | Reconfigurare N=8 catre N=2 | PASS | probe=12 | fail=0
+  43 | Sliding window | Reconfigurare N=4 catre N=3 dupa anomalie | PASS | probe=9 | fail=0
+  44 | Sliding window | Fereastra constanta si aparitia unei valori diferite | PASS | probe=9 | fail=0
+  45 | Sliding window | N=64 si mai multe rotiri ale bufferului | PASS | probe=81 | fail=0
+  RND-100 | Random | 100 esantioane pseudo-aleatorii, seed=20261112 | PASS | probe=100 | fail=0
+
+CSV: C:\alex_utcn\ssc\Z-Score\python_verification\python_verification\results\hardware_test_results.csv
